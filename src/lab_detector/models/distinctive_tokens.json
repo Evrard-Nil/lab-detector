@@ -1,0 +1,4710 @@
+{
+  "code": {
+    "anthropic": [
+      {
+        "token": " it",
+        "zone": "comment",
+        "p_lab_tpm": 0.823,
+        "p_lab_group": 0.498,
+        "groups": 2766,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 2361.5,
+          "google": 176.6,
+          "openai": 197.5,
+          "other": 134.5
+        },
+        "probs": {
+          "anthropic": 0.823,
+          "google": 0.062,
+          "openai": 0.069,
+          "other": 0.047
+        }
+      },
+      {
+        "token": "'s",
+        "zone": "comment",
+        "p_lab_tpm": 0.818,
+        "p_lab_group": 0.47,
+        "groups": 2771,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 2679.9,
+          "google": 291.8,
+          "openai": 240.6,
+          "other": 63.8
+        },
+        "probs": {
+          "anthropic": 0.818,
+          "google": 0.089,
+          "openai": 0.073,
+          "other": 0.019
+        }
+      },
+      {
+        "token": " so",
+        "zone": "comment",
+        "p_lab_tpm": 0.823,
+        "p_lab_group": 0.515,
+        "groups": 2717,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 1764.8,
+          "google": 209.6,
+          "openai": 122.0,
+          "other": 46.7
+        },
+        "probs": {
+          "anthropic": 0.823,
+          "google": 0.098,
+          "openai": 0.057,
+          "other": 0.022
+        }
+      },
+      {
+        "token": " no",
+        "zone": "comment",
+        "p_lab_tpm": 0.803,
+        "p_lab_group": 0.493,
+        "groups": 2130,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 1046.5,
+          "google": 107.5,
+          "openai": 103.9,
+          "other": 45.3
+        },
+        "probs": {
+          "anthropic": 0.803,
+          "google": 0.082,
+          "openai": 0.08,
+          "other": 0.035
+        }
+      },
+      {
+        "token": " one",
+        "zone": "comment",
+        "p_lab_tpm": 0.824,
+        "p_lab_group": 0.499,
+        "groups": 2170,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 1141.7,
+          "google": 96.5,
+          "openai": 106.3,
+          "other": 40.5
+        },
+        "probs": {
+          "anthropic": 0.824,
+          "google": 0.07,
+          "openai": 0.077,
+          "other": 0.029
+        }
+      },
+      {
+        "token": "the",
+        "zone": "comment",
+        "p_lab_tpm": 0.944,
+        "p_lab_group": 0.814,
+        "groups": 853,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 215.0,
+          "google": 3.7,
+          "openai": 6.4,
+          "other": 2.7
+        },
+        "probs": {
+          "anthropic": 0.944,
+          "google": 0.016,
+          "openai": 0.028,
+          "other": 0.012
+        }
+      },
+      {
+        "token": " would",
+        "zone": "comment",
+        "p_lab_tpm": 0.879,
+        "p_lab_group": 0.621,
+        "groups": 1321,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 453.4,
+          "google": 22.8,
+          "openai": 35.3,
+          "other": 4.1
+        },
+        "probs": {
+          "anthropic": 0.879,
+          "google": 0.044,
+          "openai": 0.068,
+          "other": 0.008
+        }
+      },
+      {
+        "token": " The",
+        "zone": "comment",
+        "p_lab_tpm": 0.712,
+        "p_lab_group": 0.472,
+        "groups": 2757,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 2042.2,
+          "google": 141.2,
+          "openai": 293.5,
+          "other": 389.7
+        },
+        "probs": {
+          "anthropic": 0.712,
+          "google": 0.049,
+          "openai": 0.102,
+          "other": 0.136
+        }
+      },
+      {
+        "token": " that",
+        "zone": "comment",
+        "p_lab_tpm": 0.747,
+        "p_lab_group": 0.491,
+        "groups": 2445,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 1435.7,
+          "google": 110.3,
+          "openai": 196.0,
+          "other": 179.8
+        },
+        "probs": {
+          "anthropic": 0.747,
+          "google": 0.057,
+          "openai": 0.102,
+          "other": 0.094
+        }
+      },
+      {
+        "token": " as",
+        "zone": "comment",
+        "p_lab_tpm": 0.758,
+        "p_lab_group": 0.495,
+        "groups": 2310,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 1185.6,
+          "google": 116.8,
+          "openai": 133.3,
+          "other": 127.6
+        },
+        "probs": {
+          "anthropic": 0.758,
+          "google": 0.075,
+          "openai": 0.085,
+          "other": 0.082
+        }
+      },
+      {
+        "token": " `",
+        "zone": "comment",
+        "p_lab_tpm": 0.731,
+        "p_lab_group": 0.502,
+        "groups": 2436,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 2718.0,
+          "google": 591.0,
+          "openai": 335.2,
+          "other": 76.2
+        },
+        "probs": {
+          "anthropic": 0.731,
+          "google": 0.159,
+          "openai": 0.09,
+          "other": 0.02
+        }
+      },
+      {
+        "token": " every",
+        "zone": "comment",
+        "p_lab_tpm": 0.829,
+        "p_lab_group": 0.539,
+        "groups": 1671,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 567.0,
+          "google": 53.3,
+          "openai": 54.9,
+          "other": 8.9
+        },
+        "probs": {
+          "anthropic": 0.829,
+          "google": 0.078,
+          "openai": 0.08,
+          "other": 0.013
+        }
+      },
+      {
+        "token": "`",
+        "zone": "comment",
+        "p_lab_tpm": 0.739,
+        "p_lab_group": 0.516,
+        "groups": 2305,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 2099.4,
+          "google": 436.3,
+          "openai": 246.5,
+          "other": 58.3
+        },
+        "probs": {
+          "anthropic": 0.739,
+          "google": 0.154,
+          "openai": 0.087,
+          "other": 0.021
+        }
+      },
+      {
+        "token": " A",
+        "zone": "comment",
+        "p_lab_tpm": 0.741,
+        "p_lab_group": 0.454,
+        "groups": 2349,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 1196.4,
+          "google": 142.9,
+          "openai": 228.9,
+          "other": 46.7
+        },
+        "probs": {
+          "anthropic": 0.741,
+          "google": 0.088,
+          "openai": 0.142,
+          "other": 0.029
+        }
+      },
+      {
+        "token": " what",
+        "zone": "comment",
+        "p_lab_tpm": 0.939,
+        "p_lab_group": 0.741,
+        "groups": 1101,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 324.0,
+          "google": 11.4,
+          "openai": 8.8,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.939,
+          "google": 0.033,
+          "openai": 0.026,
+          "other": 0.002
+        }
+      },
+      {
+        "token": " own",
+        "zone": "comment",
+        "p_lab_tpm": 0.825,
+        "p_lab_group": 0.528,
+        "groups": 1508,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 505.1,
+          "google": 46.8,
+          "openai": 55.4,
+          "other": 4.8
+        },
+        "probs": {
+          "anthropic": 0.825,
+          "google": 0.076,
+          "openai": 0.09,
+          "other": 0.008
+        }
+      },
+      {
+        "token": " its",
+        "zone": "comment",
+        "p_lab_tpm": 0.774,
+        "p_lab_group": 0.46,
+        "groups": 2403,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 1419.5,
+          "google": 155.9,
+          "openai": 231.3,
+          "other": 28.1
+        },
+        "probs": {
+          "anthropic": 0.774,
+          "google": 0.085,
+          "openai": 0.126,
+          "other": 0.015
+        }
+      },
+      {
+        "token": " only",
+        "zone": "comment",
+        "p_lab_tpm": 0.736,
+        "p_lab_group": 0.459,
+        "groups": 2055,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 759.1,
+          "google": 101.8,
+          "openai": 137.2,
+          "other": 32.9
+        },
+        "probs": {
+          "anthropic": 0.736,
+          "google": 0.099,
+          "openai": 0.133,
+          "other": 0.032
+        }
+      },
+      {
+        "token": " not",
+        "zone": "comment",
+        "p_lab_tpm": 0.687,
+        "p_lab_group": 0.45,
+        "groups": 2370,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 1111.7,
+          "google": 155.5,
+          "openai": 219.1,
+          "other": 131.1
+        },
+        "probs": {
+          "anthropic": 0.687,
+          "google": 0.096,
+          "openai": 0.135,
+          "other": 0.081
+        }
+      },
+      {
+        "token": " has",
+        "zone": "comment",
+        "p_lab_tpm": 0.753,
+        "p_lab_group": 0.487,
+        "groups": 1513,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 504.3,
+          "google": 53.7,
+          "openai": 66.6,
+          "other": 44.6
+        },
+        "probs": {
+          "anthropic": 0.753,
+          "google": 0.08,
+          "openai": 0.1,
+          "other": 0.067
+        }
+      },
+      {
+        "token": ").",
+        "zone": "comment",
+        "p_lab_tpm": 0.814,
+        "p_lab_group": 0.516,
+        "groups": 1510,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 518.9,
+          "google": 64.3,
+          "openai": 33.3,
+          "other": 21.3
+        },
+        "probs": {
+          "anthropic": 0.814,
+          "google": 0.101,
+          "openai": 0.052,
+          "other": 0.033
+        }
+      },
+      {
+        "token": " row",
+        "zone": "comment",
+        "p_lab_tpm": 0.808,
+        "p_lab_group": 0.468,
+        "groups": 1150,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 617.9,
+          "google": 62.7,
+          "openai": 83.3,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.808,
+          "google": 0.082,
+          "openai": 0.109,
+          "other": 0.001
+        }
+      },
+      {
+        "token": " at",
+        "zone": "comment",
+        "p_lab_tpm": 0.7,
+        "p_lab_group": 0.456,
+        "groups": 1660,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 609.2,
+          "google": 80.2,
+          "openai": 81.8,
+          "other": 98.8
+        },
+        "probs": {
+          "anthropic": 0.7,
+          "google": 0.092,
+          "openai": 0.094,
+          "other": 0.114
+        }
+      },
+      {
+        "token": " per",
+        "zone": "comment",
+        "p_lab_tpm": 0.834,
+        "p_lab_group": 0.536,
+        "groups": 1144,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 393.8,
+          "google": 54.1,
+          "openai": 21.1,
+          "other": 3.4
+        },
+        "probs": {
+          "anthropic": 0.834,
+          "google": 0.115,
+          "openai": 0.045,
+          "other": 0.007
+        }
+      },
+      {
+        "token": " —",
+        "zone": "comment",
+        "p_lab_tpm": 0.943,
+        "p_lab_group": 0.678,
+        "groups": 1621,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 1722.6,
+          "google": 58.6,
+          "openai": 44.1,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.943,
+          "google": 0.032,
+          "openai": 0.024,
+          "other": 0.0
+        }
+      },
+      {
+        "token": ";",
+        "zone": "comment",
+        "p_lab_tpm": 0.701,
+        "p_lab_group": 0.472,
+        "groups": 2274,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 1012.0,
+          "google": 193.7,
+          "openai": 174.5,
+          "other": 62.4
+        },
+        "probs": {
+          "anthropic": 0.701,
+          "google": 0.134,
+          "openai": 0.121,
+          "other": 0.043
+        }
+      },
+      {
+        "token": " them",
+        "zone": "comment",
+        "p_lab_tpm": 0.832,
+        "p_lab_group": 0.554,
+        "groups": 1218,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 322.8,
+          "google": 25.6,
+          "openai": 19.1,
+          "other": 20.6
+        },
+        "probs": {
+          "anthropic": 0.832,
+          "google": 0.066,
+          "openai": 0.049,
+          "other": 0.053
+        }
+      },
+      {
+        "token": " read",
+        "zone": "comment",
+        "p_lab_tpm": 0.771,
+        "p_lab_group": 0.464,
+        "groups": 1412,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 558.8,
+          "google": 81.4,
+          "openai": 75.0,
+          "other": 9.6
+        },
+        "probs": {
+          "anthropic": 0.771,
+          "google": 0.112,
+          "openai": 0.103,
+          "other": 0.013
+        }
+      },
+      {
+        "token": " was",
+        "zone": "comment",
+        "p_lab_tpm": 0.793,
+        "p_lab_group": 0.567,
+        "groups": 1286,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 349.2,
+          "google": 35.0,
+          "openai": 41.2,
+          "other": 15.1
+        },
+        "probs": {
+          "anthropic": 0.793,
+          "google": 0.079,
+          "openai": 0.093,
+          "other": 0.034
+        }
+      },
+      {
+        "token": " holds",
+        "zone": "comment",
+        "p_lab_tpm": 0.894,
+        "p_lab_group": 0.61,
+        "groups": 739,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 177.4,
+          "google": 12.2,
+          "openai": 7.4,
+          "other": 1.4
+        },
+        "probs": {
+          "anthropic": 0.894,
+          "google": 0.062,
+          "openai": 0.037,
+          "other": 0.007
+        }
+      },
+      {
+        "token": " they",
+        "zone": "comment",
+        "p_lab_tpm": 0.794,
+        "p_lab_group": 0.537,
+        "groups": 825,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 185.0,
+          "google": 13.8,
+          "openai": 19.1,
+          "other": 15.1
+        },
+        "probs": {
+          "anthropic": 0.794,
+          "google": 0.059,
+          "openai": 0.082,
+          "other": 0.065
+        }
+      },
+      {
+        "token": " name",
+        "zone": "comment",
+        "p_lab_tpm": 0.701,
+        "p_lab_group": 0.471,
+        "groups": 921,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 365.8,
+          "google": 40.3,
+          "openai": 53.9,
+          "other": 61.8
+        },
+        "probs": {
+          "anthropic": 0.701,
+          "google": 0.077,
+          "openai": 0.103,
+          "other": 0.118
+        }
+      },
+      {
+        "token": " same",
+        "zone": "comment",
+        "p_lab_tpm": 0.754,
+        "p_lab_group": 0.456,
+        "groups": 1622,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 523.1,
+          "google": 72.0,
+          "openai": 86.2,
+          "other": 12.4
+        },
+        "probs": {
+          "anthropic": 0.754,
+          "google": 0.104,
+          "openai": 0.124,
+          "other": 0.018
+        }
+      },
+      {
+        "token": " never",
+        "zone": "comment",
+        "p_lab_tpm": 0.76,
+        "p_lab_group": 0.453,
+        "groups": 1443,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 498.0,
+          "google": 85.5,
+          "openai": 70.6,
+          "other": 1.4
+        },
+        "probs": {
+          "anthropic": 0.76,
+          "google": 0.13,
+          "openai": 0.108,
+          "other": 0.002
+        }
+      },
+      {
+        "token": " nothing",
+        "zone": "comment",
+        "p_lab_tpm": 0.859,
+        "p_lab_group": 0.683,
+        "groups": 1182,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 348.0,
+          "google": 19.5,
+          "openai": 14.2,
+          "other": 23.3
+        },
+        "probs": {
+          "anthropic": 0.859,
+          "google": 0.048,
+          "openai": 0.035,
+          "other": 0.058
+        }
+      }
+    ],
+    "google": [
+      {
+        "token": "repo",
+        "zone": "identifier",
+        "p_lab_tpm": 0.874,
+        "p_lab_group": 0.625,
+        "groups": 34,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 120.0,
+          "google": 1847.4,
+          "openai": 139.2,
+          "other": 6.9
+        },
+        "probs": {
+          "anthropic": 0.057,
+          "google": 0.874,
+          "openai": 0.066,
+          "other": 0.003
+        }
+      },
+      {
+        "token": "var",
+        "zone": "string",
+        "p_lab_tpm": 0.972,
+        "p_lab_group": 0.818,
+        "groups": 12,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 6.1,
+          "google": 337.4,
+          "openai": 2.9,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.017,
+          "google": 0.972,
+          "openai": 0.008,
+          "other": 0.002
+        }
+      },
+      {
+        "token": "idx",
+        "zone": "identifier",
+        "p_lab_tpm": 0.666,
+        "p_lab_group": 0.764,
+        "groups": 40,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 77.9,
+          "google": 243.0,
+          "openai": 42.6,
+          "other": 1.4
+        },
+        "probs": {
+          "anthropic": 0.213,
+          "google": 0.666,
+          "openai": 0.117,
+          "other": 0.004
+        }
+      },
+      {
+        "token": ")]",
+        "zone": "string",
+        "p_lab_tpm": 0.948,
+        "p_lab_group": 0.718,
+        "groups": 12,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 11.6,
+          "google": 260.1,
+          "openai": 2.0,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.042,
+          "google": 0.948,
+          "openai": 0.007,
+          "other": 0.003
+        }
+      },
+      {
+        "token": "track",
+        "zone": "identifier",
+        "p_lab_tpm": 0.732,
+        "p_lab_group": 0.586,
+        "groups": 14,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 24.7,
+          "google": 239.3,
+          "openai": 60.3,
+          "other": 2.7
+        },
+        "probs": {
+          "anthropic": 0.076,
+          "google": 0.732,
+          "openai": 0.184,
+          "other": 0.008
+        }
+      },
+      {
+        "token": "compile",
+        "zone": "identifier",
+        "p_lab_tpm": 0.763,
+        "p_lab_group": 0.682,
+        "groups": 22,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 24.1,
+          "google": 157.5,
+          "openai": 17.2,
+          "other": 7.5
+        },
+        "probs": {
+          "anthropic": 0.117,
+          "google": 0.763,
+          "openai": 0.083,
+          "other": 0.037
+        }
+      },
+      {
+        "token": "dir",
+        "zone": "identifier",
+        "p_lab_tpm": 0.585,
+        "p_lab_group": 0.482,
+        "groups": 39,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 168.2,
+          "google": 829.9,
+          "openai": 214.6,
+          "other": 205.2
+        },
+        "probs": {
+          "anthropic": 0.119,
+          "google": 0.585,
+          "openai": 0.151,
+          "other": 0.145
+        }
+      },
+      {
+        "token": "ack",
+        "zone": "identifier",
+        "p_lab_tpm": 0.653,
+        "p_lab_group": 0.633,
+        "groups": 36,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 133.6,
+          "google": 364.7,
+          "openai": 47.5,
+          "other": 12.4
+        },
+        "probs": {
+          "anthropic": 0.239,
+          "google": 0.653,
+          "openai": 0.085,
+          "other": 0.022
+        }
+      },
+      {
+        "token": " ->",
+        "zone": "comment",
+        "p_lab_tpm": 0.676,
+        "p_lab_group": 0.825,
+        "groups": 41,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 16.1,
+          "google": 108.7,
+          "openai": 19.6,
+          "other": 16.5
+        },
+        "probs": {
+          "anthropic": 0.1,
+          "google": 0.676,
+          "openai": 0.122,
+          "other": 0.102
+        }
+      },
+      {
+        "token": "ws",
+        "zone": "identifier",
+        "p_lab_tpm": 0.66,
+        "p_lab_group": 0.676,
+        "groups": 52,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 296.1,
+          "google": 698.0,
+          "openai": 44.1,
+          "other": 19.9
+        },
+        "probs": {
+          "anthropic": 0.28,
+          "google": 0.66,
+          "openai": 0.042,
+          "other": 0.019
+        }
+      },
+      {
+        "token": "reset",
+        "zone": "identifier",
+        "p_lab_tpm": 0.656,
+        "p_lab_group": 0.468,
+        "groups": 50,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 137.8,
+          "google": 510.0,
+          "openai": 77.4,
+          "other": 52.1
+        },
+        "probs": {
+          "anthropic": 0.177,
+          "google": 0.656,
+          "openai": 0.1,
+          "other": 0.067
+        }
+      },
+      {
+        "token": "real",
+        "zone": "identifier",
+        "p_lab_tpm": 0.749,
+        "p_lab_group": 0.557,
+        "groups": 38,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 66.0,
+          "google": 410.3,
+          "openai": 52.9,
+          "other": 18.5
+        },
+        "probs": {
+          "anthropic": 0.121,
+          "google": 0.749,
+          "openai": 0.097,
+          "other": 0.034
+        }
+      },
+      {
+        "token": "m",
+        "zone": "string",
+        "p_lab_tpm": 0.611,
+        "p_lab_group": 0.684,
+        "groups": 57,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 85.9,
+          "google": 221.0,
+          "openai": 46.1,
+          "other": 8.9
+        },
+        "probs": {
+          "anthropic": 0.237,
+          "google": 0.611,
+          "openai": 0.127,
+          "other": 0.025
+        }
+      },
+      {
+        "token": "caps",
+        "zone": "identifier",
+        "p_lab_tpm": 0.863,
+        "p_lab_group": 0.884,
+        "groups": 13,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 3.5,
+          "google": 50.9,
+          "openai": 3.9,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.059,
+          "google": 0.863,
+          "openai": 0.066,
+          "other": 0.012
+        }
+      },
+      {
+        "token": "sl",
+        "zone": "identifier",
+        "p_lab_tpm": 0.596,
+        "p_lab_group": 0.565,
+        "groups": 35,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 143.0,
+          "google": 336.6,
+          "openai": 41.2,
+          "other": 43.9
+        },
+        "probs": {
+          "anthropic": 0.253,
+          "google": 0.596,
+          "openai": 0.073,
+          "other": 0.078
+        }
+      },
+      {
+        "token": "best",
+        "zone": "identifier",
+        "p_lab_tpm": 0.577,
+        "p_lab_group": 0.618,
+        "groups": 18,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 78.4,
+          "google": 160.8,
+          "openai": 28.4,
+          "other": 11.0
+        },
+        "probs": {
+          "anthropic": 0.281,
+          "google": 0.577,
+          "openai": 0.102,
+          "other": 0.039
+        }
+      },
+      {
+        "token": "pr",
+        "zone": "identifier",
+        "p_lab_tpm": 0.582,
+        "p_lab_group": 0.562,
+        "groups": 29,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 99.2,
+          "google": 327.2,
+          "openai": 132.8,
+          "other": 2.7
+        },
+        "probs": {
+          "anthropic": 0.176,
+          "google": 0.582,
+          "openai": 0.236,
+          "other": 0.005
+        }
+      },
+      {
+        "token": "cleaned",
+        "zone": "identifier",
+        "p_lab_tpm": 0.746,
+        "p_lab_group": 0.771,
+        "groups": 16,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 12.4,
+          "google": 73.3,
+          "openai": 11.8,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.127,
+          "google": 0.746,
+          "openai": 0.12,
+          "other": 0.007
+        }
+      },
+      {
+        "token": "|",
+        "zone": "string",
+        "p_lab_tpm": 0.589,
+        "p_lab_group": 0.679,
+        "groups": 44,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 94.0,
+          "google": 179.9,
+          "openai": 27.4,
+          "other": 4.1
+        },
+        "probs": {
+          "anthropic": 0.308,
+          "google": 0.589,
+          "openai": 0.09,
+          "other": 0.013
+        }
+      },
+      {
+        "token": ")\",\n",
+        "zone": "string",
+        "p_lab_tpm": 0.598,
+        "p_lab_group": 0.684,
+        "groups": 40,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 36.2,
+          "google": 98.9,
+          "openai": 28.9,
+          "other": 1.4
+        },
+        "probs": {
+          "anthropic": 0.219,
+          "google": 0.598,
+          "openai": 0.175,
+          "other": 0.008
+        }
+      },
+      {
+        "token": "uted",
+        "zone": "string",
+        "p_lab_tpm": 0.845,
+        "p_lab_group": 0.741,
+        "groups": 12,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 8.1,
+          "google": 96.1,
+          "openai": 8.8,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.071,
+          "google": 0.845,
+          "openai": 0.078,
+          "other": 0.006
+        }
+      },
+      {
+        "token": "compact",
+        "zone": "identifier",
+        "p_lab_tpm": 0.58,
+        "p_lab_group": 0.663,
+        "groups": 31,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 78.4,
+          "google": 179.9,
+          "openai": 51.0,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.253,
+          "google": 0.58,
+          "openai": 0.164,
+          "other": 0.002
+        }
+      },
+      {
+        "token": "outputs",
+        "zone": "identifier",
+        "p_lab_tpm": 0.72,
+        "p_lab_group": 0.595,
+        "groups": 21,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 46.1,
+          "google": 226.3,
+          "openai": 41.2,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.147,
+          "google": 0.72,
+          "openai": 0.131,
+          "other": 0.002
+        }
+      },
+      {
+        "token": "snap",
+        "zone": "identifier",
+        "p_lab_tpm": 0.583,
+        "p_lab_group": 0.644,
+        "groups": 27,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 80.8,
+          "google": 177.1,
+          "openai": 39.2,
+          "other": 6.9
+        },
+        "probs": {
+          "anthropic": 0.266,
+          "google": 0.583,
+          "openai": 0.129,
+          "other": 0.023
+        }
+      },
+      {
+        "token": "-s",
+        "zone": "string",
+        "p_lab_tpm": 0.628,
+        "p_lab_group": 0.619,
+        "groups": 33,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 54.0,
+          "google": 144.9,
+          "openai": 25.0,
+          "other": 6.9
+        },
+        "probs": {
+          "anthropic": 0.234,
+          "google": 0.628,
+          "openai": 0.108,
+          "other": 0.03
+        }
+      },
+      {
+        "token": "restore",
+        "zone": "identifier",
+        "p_lab_tpm": 0.635,
+        "p_lab_group": 0.535,
+        "groups": 37,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 124.2,
+          "google": 378.9,
+          "openai": 64.2,
+          "other": 29.5
+        },
+        "probs": {
+          "anthropic": 0.208,
+          "google": 0.635,
+          "openai": 0.108,
+          "other": 0.049
+        }
+      },
+      {
+        "token": "sec",
+        "zone": "identifier",
+        "p_lab_tpm": 0.718,
+        "p_lab_group": 0.714,
+        "groups": 14,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 17.2,
+          "google": 136.8,
+          "openai": 17.2,
+          "other": 19.2
+        },
+        "probs": {
+          "anthropic": 0.091,
+          "google": 0.718,
+          "openai": 0.09,
+          "other": 0.101
+        }
+      },
+      {
+        "token": "div",
+        "zone": "string",
+        "p_lab_tpm": 0.661,
+        "p_lab_group": 0.552,
+        "groups": 20,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 78.5,
+          "google": 287.4,
+          "openai": 41.7,
+          "other": 27.4
+        },
+        "probs": {
+          "anthropic": 0.18,
+          "google": 0.661,
+          "openai": 0.096,
+          "other": 0.063
+        }
+      },
+      {
+        "token": ")\"",
+        "zone": "string",
+        "p_lab_tpm": 0.663,
+        "p_lab_group": 0.553,
+        "groups": 17,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 29.4,
+          "google": 77.7,
+          "openai": 8.8,
+          "other": 1.4
+        },
+        "probs": {
+          "anthropic": 0.25,
+          "google": 0.663,
+          "openai": 0.075,
+          "other": 0.012
+        }
+      },
+      {
+        "token": "\">${",
+        "zone": "string",
+        "p_lab_tpm": 0.87,
+        "p_lab_group": 0.792,
+        "groups": 13,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 7.0,
+          "google": 63.9,
+          "openai": 0.5,
+          "other": 2.1
+        },
+        "probs": {
+          "anthropic": 0.095,
+          "google": 0.87,
+          "openai": 0.007,
+          "other": 0.028
+        }
+      },
+      {
+        "token": "inspect",
+        "zone": "identifier",
+        "p_lab_tpm": 0.64,
+        "p_lab_group": 0.68,
+        "groups": 18,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 26.6,
+          "google": 97.7,
+          "openai": 25.0,
+          "other": 3.4
+        },
+        "probs": {
+          "anthropic": 0.174,
+          "google": 0.64,
+          "openai": 0.164,
+          "other": 0.022
+        }
+      },
+      {
+        "token": "exclude",
+        "zone": "identifier",
+        "p_lab_tpm": 0.644,
+        "p_lab_group": 0.64,
+        "groups": 24,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 39.5,
+          "google": 102.2,
+          "openai": 12.7,
+          "other": 4.1
+        },
+        "probs": {
+          "anthropic": 0.249,
+          "google": 0.644,
+          "openai": 0.08,
+          "other": 0.026
+        }
+      },
+      {
+        "token": "font",
+        "zone": "string",
+        "p_lab_tpm": 0.657,
+        "p_lab_group": 0.594,
+        "groups": 13,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 25.9,
+          "google": 65.1,
+          "openai": 7.4,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.261,
+          "google": 0.657,
+          "openai": 0.074,
+          "other": 0.007
+        }
+      },
+      {
+        "token": "ts",
+        "zone": "identifier",
+        "p_lab_tpm": 0.695,
+        "p_lab_group": 0.555,
+        "groups": 15,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 54.7,
+          "google": 199.0,
+          "openai": 26.0,
+          "other": 6.9
+        },
+        "probs": {
+          "anthropic": 0.191,
+          "google": 0.695,
+          "openai": 0.091,
+          "other": 0.024
+        }
+      },
+      {
+        "token": "sent",
+        "zone": "identifier",
+        "p_lab_tpm": 0.56,
+        "p_lab_group": 0.537,
+        "groups": 50,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 259.2,
+          "google": 463.2,
+          "openai": 103.4,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.314,
+          "google": 0.56,
+          "openai": 0.125,
+          "other": 0.001
+        }
+      }
+    ],
+    "openai": [
+      {
+        "token": "preparation",
+        "zone": "identifier",
+        "p_lab_tpm": 0.755,
+        "p_lab_group": 0.469,
+        "groups": 65,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 70.5,
+          "google": 121.3,
+          "openai": 594.4,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.09,
+          "google": 0.154,
+          "openai": 0.755,
+          "other": 0.001
+        }
+      },
+      {
+        "token": " evidence",
+        "zone": "string",
+        "p_lab_tpm": 0.709,
+        "p_lab_group": 0.54,
+        "groups": 79,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 42.1,
+          "google": 13.0,
+          "openai": 135.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.22,
+          "google": 0.068,
+          "openai": 0.709,
+          "other": 0.004
+        }
+      },
+      {
+        "token": "paration",
+        "zone": "identifier",
+        "p_lab_tpm": 0.719,
+        "p_lab_group": 0.461,
+        "groups": 63,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 73.2,
+          "google": 120.9,
+          "openai": 497.9,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.106,
+          "google": 0.175,
+          "openai": 0.719,
+          "other": 0.001
+        }
+      },
+      {
+        "token": "intent",
+        "zone": "identifier",
+        "p_lab_tpm": 0.767,
+        "p_lab_group": 0.616,
+        "groups": 20,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 20.0,
+          "google": 1.6,
+          "openai": 73.5,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.209,
+          "google": 0.017,
+          "openai": 0.767,
+          "other": 0.007
+        }
+      },
+      {
+        "token": " original",
+        "zone": "string",
+        "p_lab_tpm": 0.58,
+        "p_lab_group": 0.473,
+        "groups": 64,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 30.7,
+          "google": 16.3,
+          "openai": 65.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.271,
+          "google": 0.144,
+          "openai": 0.58,
+          "other": 0.006
+        }
+      },
+      {
+        "token": " decision",
+        "zone": "string",
+        "p_lab_tpm": 0.698,
+        "p_lab_group": 0.492,
+        "groups": 30,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 10.2,
+          "google": 4.9,
+          "openai": 36.3,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.195,
+          "google": 0.094,
+          "openai": 0.698,
+          "other": 0.013
+        }
+      },
+      {
+        "token": " preparation",
+        "zone": "string",
+        "p_lab_tpm": 0.637,
+        "p_lab_group": 0.457,
+        "groups": 58,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 17.7,
+          "google": 32.2,
+          "openai": 88.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.127,
+          "google": 0.231,
+          "openai": 0.637,
+          "other": 0.005
+        }
+      },
+      {
+        "token": "thetic",
+        "zone": "string",
+        "p_lab_tpm": 0.825,
+        "p_lab_group": 0.757,
+        "groups": 14,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 3.3,
+          "google": 0.4,
+          "openai": 20.6,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.132,
+          "google": 0.016,
+          "openai": 0.825,
+          "other": 0.027
+        }
+      },
+      {
+        "token": "retained",
+        "zone": "identifier",
+        "p_lab_tpm": 0.645,
+        "p_lab_group": 0.573,
+        "groups": 30,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 13.4,
+          "google": 10.2,
+          "openai": 44.1,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.197,
+          "google": 0.149,
+          "openai": 0.645,
+          "other": 0.01
+        }
+      },
+      {
+        "token": "ret",
+        "zone": "string",
+        "p_lab_tpm": 0.661,
+        "p_lab_group": 0.642,
+        "groups": 48,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 11.8,
+          "google": 4.9,
+          "openai": 33.8,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.23,
+          "google": 0.096,
+          "openai": 0.661,
+          "other": 0.013
+        }
+      },
+      {
+        "token": " native",
+        "zone": "string",
+        "p_lab_tpm": 0.598,
+        "p_lab_group": 0.467,
+        "groups": 49,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 30.9,
+          "google": 12.2,
+          "openai": 65.2,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.283,
+          "google": 0.112,
+          "openai": 0.598,
+          "other": 0.006
+        }
+      },
+      {
+        "token": "anyhow",
+        "zone": "identifier",
+        "p_lab_tpm": 0.56,
+        "p_lab_group": 0.483,
+        "groups": 20,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 11.8,
+          "google": 9.8,
+          "openai": 28.4,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.234,
+          "google": 0.193,
+          "openai": 0.56,
+          "other": 0.014
+        }
+      },
+      {
+        "token": " identity",
+        "zone": "string",
+        "p_lab_tpm": 0.641,
+        "p_lab_group": 0.5,
+        "groups": 49,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 18.3,
+          "google": 6.5,
+          "openai": 45.6,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.258,
+          "google": 0.092,
+          "openai": 0.641,
+          "other": 0.01
+        }
+      },
+      {
+        "token": " including",
+        "zone": "string",
+        "p_lab_tpm": 0.606,
+        "p_lab_group": 0.514,
+        "groups": 73,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 21.7,
+          "google": 8.5,
+          "openai": 47.5,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.277,
+          "google": 0.109,
+          "openai": 0.606,
+          "other": 0.009
+        }
+      },
+      {
+        "token": " uncertain",
+        "zone": "string",
+        "p_lab_tpm": 0.755,
+        "p_lab_group": 0.59,
+        "groups": 13,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 1.6,
+          "google": 1.2,
+          "openai": 10.8,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.112,
+          "google": 0.085,
+          "openai": 0.755,
+          "other": 0.048
+        }
+      },
+      {
+        "token": " retain",
+        "zone": "comment",
+        "p_lab_tpm": 0.739,
+        "p_lab_group": 0.71,
+        "groups": 32,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 4.7,
+          "google": 1.2,
+          "openai": 18.6,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.186,
+          "google": 0.048,
+          "openai": 0.739,
+          "other": 0.027
+        }
+      },
+      {
+        "token": "screenshot",
+        "zone": "identifier",
+        "p_lab_tpm": 0.763,
+        "p_lab_group": 0.739,
+        "groups": 14,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 4.1,
+          "google": 0.4,
+          "openai": 16.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.187,
+          "google": 0.019,
+          "openai": 0.763,
+          "other": 0.031
+        }
+      },
+      {
+        "token": " retained",
+        "zone": "string",
+        "p_lab_tpm": 0.644,
+        "p_lab_group": 0.498,
+        "groups": 21,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 5.3,
+          "google": 3.3,
+          "openai": 16.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.204,
+          "google": 0.126,
+          "openai": 0.644,
+          "other": 0.027
+        }
+      },
+      {
+        "token": " Preserve",
+        "zone": "comment",
+        "p_lab_tpm": 0.639,
+        "p_lab_group": 0.553,
+        "groups": 24,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 5.9,
+          "google": 2.0,
+          "openai": 15.2,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.247,
+          "google": 0.086,
+          "openai": 0.639,
+          "other": 0.029
+        }
+      },
+      {
+        "token": " unfinished",
+        "zone": "string",
+        "p_lab_tpm": 0.794,
+        "p_lab_group": 0.725,
+        "groups": 13,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 2.6,
+          "google": 0.4,
+          "openai": 14.2,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.145,
+          "google": 0.023,
+          "openai": 0.794,
+          "other": 0.038
+        }
+      },
+      {
+        "token": " actual",
+        "zone": "string",
+        "p_lab_tpm": 0.589,
+        "p_lab_group": 0.606,
+        "groups": 21,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 7.4,
+          "google": 0.8,
+          "openai": 13.7,
+          "other": 1.4
+        },
+        "probs": {
+          "anthropic": 0.317,
+          "google": 0.035,
+          "openai": 0.589,
+          "other": 0.059
+        }
+      },
+      {
+        "token": "retain",
+        "zone": "identifier",
+        "p_lab_tpm": 0.684,
+        "p_lab_group": 0.592,
+        "groups": 20,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 5.8,
+          "google": 1.2,
+          "openai": 19.6,
+          "other": 2.1
+        },
+        "probs": {
+          "anthropic": 0.202,
+          "google": 0.043,
+          "openai": 0.684,
+          "other": 0.072
+        }
+      },
+      {
+        "token": " replacement",
+        "zone": "string",
+        "p_lab_tpm": 0.571,
+        "p_lab_group": 0.482,
+        "groups": 21,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 9.0,
+          "google": 2.8,
+          "openai": 16.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.307,
+          "google": 0.098,
+          "openai": 0.571,
+          "other": 0.024
+        }
+      },
+      {
+        "token": "including",
+        "zone": "identifier",
+        "p_lab_tpm": 0.553,
+        "p_lab_group": 0.472,
+        "groups": 29,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 6.8,
+          "google": 3.7,
+          "openai": 17.2,
+          "other": 3.4
+        },
+        "probs": {
+          "anthropic": 0.218,
+          "google": 0.118,
+          "openai": 0.553,
+          "other": 0.111
+        }
+      },
+      {
+        "token": " inference",
+        "zone": "comment",
+        "p_lab_tpm": 0.773,
+        "p_lab_group": 0.671,
+        "groups": 14,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 2.1,
+          "google": 0.8,
+          "openai": 12.3,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.132,
+          "google": 0.051,
+          "openai": 0.773,
+          "other": 0.043
+        }
+      },
+      {
+        "token": "merged",
+        "zone": "string",
+        "p_lab_tpm": 0.713,
+        "p_lab_group": 0.533,
+        "groups": 12,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 4.0,
+          "google": 2.0,
+          "openai": 16.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.17,
+          "google": 0.087,
+          "openai": 0.713,
+          "other": 0.029
+        }
+      },
+      {
+        "token": "remain",
+        "zone": "identifier",
+        "p_lab_tpm": 0.734,
+        "p_lab_group": 0.654,
+        "groups": 15,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 2.6,
+          "google": 0.8,
+          "openai": 11.3,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.169,
+          "google": 0.053,
+          "openai": 0.734,
+          "other": 0.045
+        }
+      },
+      {
+        "token": " changing",
+        "zone": "string",
+        "p_lab_tpm": 0.599,
+        "p_lab_group": 0.504,
+        "groups": 35,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 8.8,
+          "google": 3.7,
+          "openai": 19.6,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.268,
+          "google": 0.112,
+          "openai": 0.599,
+          "other": 0.021
+        }
+      },
+      {
+        "token": "',\n",
+        "zone": "string",
+        "p_lab_tpm": 0.65,
+        "p_lab_group": 0.56,
+        "groups": 16,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 5.2,
+          "google": 2.0,
+          "openai": 14.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.229,
+          "google": 0.09,
+          "openai": 0.65,
+          "other": 0.03
+        }
+      },
+      {
+        "token": "Choose",
+        "zone": "string",
+        "p_lab_tpm": 0.609,
+        "p_lab_group": 0.492,
+        "groups": 20,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 7.5,
+          "google": 2.4,
+          "openai": 18.6,
+          "other": 2.1
+        },
+        "probs": {
+          "anthropic": 0.244,
+          "google": 0.08,
+          "openai": 0.609,
+          "other": 0.067
+        }
+      },
+      {
+        "token": " persisted",
+        "zone": "string",
+        "p_lab_tpm": 0.574,
+        "p_lab_group": 0.541,
+        "groups": 28,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 11.8,
+          "google": 1.6,
+          "openai": 19.1,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.356,
+          "google": 0.049,
+          "openai": 0.574,
+          "other": 0.021
+        }
+      },
+      {
+        "token": "transpose",
+        "zone": "identifier",
+        "p_lab_tpm": 0.683,
+        "p_lab_group": 0.552,
+        "groups": 12,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 2.4,
+          "google": 2.8,
+          "openai": 12.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.128,
+          "google": 0.153,
+          "openai": 0.683,
+          "other": 0.037
+        }
+      },
+      {
+        "token": " cancellation",
+        "zone": "string",
+        "p_lab_tpm": 0.69,
+        "p_lab_group": 0.57,
+        "groups": 14,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 3.4,
+          "google": 1.2,
+          "openai": 11.8,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.199,
+          "google": 0.072,
+          "openai": 0.69,
+          "other": 0.04
+        }
+      },
+      {
+        "token": " supplied",
+        "zone": "string",
+        "p_lab_tpm": 0.602,
+        "p_lab_group": 0.522,
+        "groups": 23,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 7.5,
+          "google": 2.8,
+          "openai": 16.7,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.27,
+          "google": 0.103,
+          "openai": 0.602,
+          "other": 0.025
+        }
+      },
+      {
+        "token": "ues",
+        "zone": "string",
+        "p_lab_tpm": 0.644,
+        "p_lab_group": 0.534,
+        "groups": 14,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 4.2,
+          "google": 2.4,
+          "openai": 13.2,
+          "other": 0.7
+        },
+        "probs": {
+          "anthropic": 0.204,
+          "google": 0.119,
+          "openai": 0.644,
+          "other": 0.033
+        }
+      }
+    ],
+    "other": [
+      {
+        "token": "builder",
+        "zone": "identifier",
+        "p_lab_tpm": 0.889,
+        "p_lab_group": 0.661,
+        "groups": 73,
+        "repos": 14,
+        "tpm": {
+          "anthropic": 14.5,
+          "google": 44.8,
+          "openai": 47.5,
+          "other": 852.9
+        },
+        "probs": {
+          "anthropic": 0.015,
+          "google": 0.047,
+          "openai": 0.05,
+          "other": 0.889
+        }
+      },
+      {
+        "token": "/*\n",
+        "zone": "comment",
+        "p_lab_tpm": 0.987,
+        "p_lab_group": 0.889,
+        "groups": 25,
+        "repos": 11,
+        "tpm": {
+          "anthropic": 2.1,
+          "google": 0.4,
+          "openai": 0.5,
+          "other": 235.3
+        },
+        "probs": {
+          "anthropic": 0.009,
+          "google": 0.002,
+          "openai": 0.002,
+          "other": 0.987
+        }
+      },
+      {
+        "token": ".org",
+        "zone": "comment",
+        "p_lab_tpm": 0.932,
+        "p_lab_group": 0.792,
+        "groups": 20,
+        "repos": 17,
+        "tpm": {
+          "anthropic": 2.3,
+          "google": 0.8,
+          "openai": 6.4,
+          "other": 129.0
+        },
+        "probs": {
+          "anthropic": 0.017,
+          "google": 0.006,
+          "openai": 0.046,
+          "other": 0.932
+        }
+      },
+      {
+        "token": "://",
+        "zone": "comment",
+        "p_lab_tpm": 0.804,
+        "p_lab_group": 0.536,
+        "groups": 43,
+        "repos": 22,
+        "tpm": {
+          "anthropic": 19.2,
+          "google": 6.5,
+          "openai": 34.8,
+          "other": 247.7
+        },
+        "probs": {
+          "anthropic": 0.062,
+          "google": 0.021,
+          "openai": 0.113,
+          "other": 0.804
+        }
+      },
+      {
+        "token": " TODO",
+        "zone": "comment",
+        "p_lab_tpm": 0.938,
+        "p_lab_group": 0.952,
+        "groups": 47,
+        "repos": 18,
+        "tpm": {
+          "anthropic": 1.1,
+          "google": 0.4,
+          "openai": 3.9,
+          "other": 81.6
+        },
+        "probs": {
+          "anthropic": 0.013,
+          "google": 0.005,
+          "openai": 0.045,
+          "other": 0.938
+        }
+      },
+      {
+        "token": " https",
+        "zone": "comment",
+        "p_lab_tpm": 0.868,
+        "p_lab_group": 0.707,
+        "groups": 28,
+        "repos": 17,
+        "tpm": {
+          "anthropic": 9.0,
+          "google": 1.6,
+          "openai": 15.7,
+          "other": 172.2
+        },
+        "probs": {
+          "anthropic": 0.045,
+          "google": 0.008,
+          "openai": 0.079,
+          "other": 0.868
+        }
+      },
+      {
+        "token": "equals",
+        "zone": "identifier",
+        "p_lab_tpm": 0.923,
+        "p_lab_group": 0.769,
+        "groups": 40,
+        "repos": 13,
+        "tpm": {
+          "anthropic": 2.9,
+          "google": 1.2,
+          "openai": 11.8,
+          "other": 190.1
+        },
+        "probs": {
+          "anthropic": 0.014,
+          "google": 0.006,
+          "openai": 0.057,
+          "other": 0.923
+        }
+      },
+      {
+        "token": "bloc",
+        "zone": "identifier",
+        "p_lab_tpm": 0.999,
+        "p_lab_group": 0.968,
+        "groups": 39,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 0.1,
+          "google": 0.4,
+          "openai": 0.5,
+          "other": 697.1
+        },
+        "probs": {
+          "anthropic": 0.0,
+          "google": 0.001,
+          "openai": 0.001,
+          "other": 0.999
+        }
+      },
+      {
+        "token": "my",
+        "zone": "identifier",
+        "p_lab_tpm": 0.945,
+        "p_lab_group": 0.736,
+        "groups": 24,
+        "repos": 9,
+        "tpm": {
+          "anthropic": 10.7,
+          "google": 2.8,
+          "openai": 2.5,
+          "other": 273.1
+        },
+        "probs": {
+          "anthropic": 0.037,
+          "google": 0.01,
+          "openai": 0.008,
+          "other": 0.945
+        }
+      },
+      {
+        "token": "bar",
+        "zone": "identifier",
+        "p_lab_tpm": 0.743,
+        "p_lab_group": 0.488,
+        "groups": 49,
+        "repos": 14,
+        "tpm": {
+          "anthropic": 58.8,
+          "google": 101.8,
+          "openai": 32.8,
+          "other": 560.6
+        },
+        "probs": {
+          "anthropic": 0.078,
+          "google": 0.135,
+          "openai": 0.044,
+          "other": 0.743
+        }
+      },
+      {
+        "token": " la",
+        "zone": "comment",
+        "p_lab_tpm": 0.986,
+        "p_lab_group": 0.917,
+        "groups": 38,
+        "repos": 9,
+        "tpm": {
+          "anthropic": 0.4,
+          "google": 0.8,
+          "openai": 0.5,
+          "other": 118.0
+        },
+        "probs": {
+          "anthropic": 0.003,
+          "google": 0.007,
+          "openai": 0.004,
+          "other": 0.986
+        }
+      },
+      {
+        "token": "icons",
+        "zone": "identifier",
+        "p_lab_tpm": 0.795,
+        "p_lab_group": 0.757,
+        "groups": 70,
+        "repos": 9,
+        "tpm": {
+          "anthropic": 9.9,
+          "google": 61.1,
+          "openai": 10.8,
+          "other": 316.3
+        },
+        "probs": {
+          "anthropic": 0.025,
+          "google": 0.153,
+          "openai": 0.027,
+          "other": 0.795
+        }
+      },
+      {
+        "token": " :",
+        "zone": "comment",
+        "p_lab_tpm": 0.883,
+        "p_lab_group": 0.788,
+        "groups": 46,
+        "repos": 12,
+        "tpm": {
+          "anthropic": 5.7,
+          "google": 7.3,
+          "openai": 2.0,
+          "other": 113.2
+        },
+        "probs": {
+          "anthropic": 0.044,
+          "google": 0.057,
+          "openai": 0.015,
+          "other": 0.883
+        }
+      },
+      {
+        "token": " le",
+        "zone": "comment",
+        "p_lab_tpm": 0.981,
+        "p_lab_group": 0.901,
+        "groups": 33,
+        "repos": 9,
+        "tpm": {
+          "anthropic": 0.6,
+          "google": 0.8,
+          "openai": 0.5,
+          "other": 98.1
+        },
+        "probs": {
+          "anthropic": 0.006,
+          "google": 0.008,
+          "openai": 0.005,
+          "other": 0.981
+        }
+      },
+      {
+        "token": "param",
+        "zone": "comment",
+        "p_lab_tpm": 0.912,
+        "p_lab_group": 0.667,
+        "groups": 17,
+        "repos": 10,
+        "tpm": {
+          "anthropic": 9.0,
+          "google": 3.7,
+          "openai": 2.5,
+          "other": 156.4
+        },
+        "probs": {
+          "anthropic": 0.052,
+          "google": 0.021,
+          "openai": 0.014,
+          "other": 0.912
+        }
+      },
+      {
+        "token": " l",
+        "zone": "comment",
+        "p_lab_tpm": 0.877,
+        "p_lab_group": 0.633,
+        "groups": 36,
+        "repos": 13,
+        "tpm": {
+          "anthropic": 11.0,
+          "google": 4.9,
+          "openai": 0.5,
+          "other": 116.6
+        },
+        "probs": {
+          "anthropic": 0.082,
+          "google": 0.037,
+          "openai": 0.004,
+          "other": 0.877
+        }
+      },
+      {
+        "token": "alignment",
+        "zone": "identifier",
+        "p_lab_tpm": 0.827,
+        "p_lab_group": 0.757,
+        "groups": 53,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 7.1,
+          "google": 57.8,
+          "openai": 11.8,
+          "other": 365.7
+        },
+        "probs": {
+          "anthropic": 0.016,
+          "google": 0.131,
+          "openai": 0.027,
+          "other": 0.827
+        }
+      },
+      {
+        "token": "green",
+        "zone": "identifier",
+        "p_lab_tpm": 0.919,
+        "p_lab_group": 0.819,
+        "groups": 30,
+        "repos": 11,
+        "tpm": {
+          "anthropic": 5.2,
+          "google": 1.2,
+          "openai": 1.0,
+          "other": 83.7
+        },
+        "probs": {
+          "anthropic": 0.057,
+          "google": 0.013,
+          "openai": 0.011,
+          "other": 0.919
+        }
+      },
+      {
+        "token": " de",
+        "zone": "comment",
+        "p_lab_tpm": 0.878,
+        "p_lab_group": 0.672,
+        "groups": 44,
+        "repos": 9,
+        "tpm": {
+          "anthropic": 19.6,
+          "google": 2.4,
+          "openai": 2.9,
+          "other": 179.8
+        },
+        "probs": {
+          "anthropic": 0.096,
+          "google": 0.012,
+          "openai": 0.014,
+          "other": 0.878
+        }
+      },
+      {
+        "token": "collection",
+        "zone": "identifier",
+        "p_lab_tpm": 0.966,
+        "p_lab_group": 0.845,
+        "groups": 25,
+        "repos": 8,
+        "tpm": {
+          "anthropic": 1.6,
+          "google": 0.8,
+          "openai": 1.5,
+          "other": 111.8
+        },
+        "probs": {
+          "anthropic": 0.014,
+          "google": 0.007,
+          "openai": 0.013,
+          "other": 0.966
+        }
+      },
+      {
+        "token": " following",
+        "zone": "comment",
+        "p_lab_tpm": 0.887,
+        "p_lab_group": 0.583,
+        "groups": 18,
+        "repos": 14,
+        "tpm": {
+          "anthropic": 4.9,
+          "google": 1.6,
+          "openai": 3.9,
+          "other": 81.6
+        },
+        "probs": {
+          "anthropic": 0.053,
+          "google": 0.018,
+          "openai": 0.043,
+          "other": 0.887
+        }
+      },
+      {
+        "token": "java",
+        "zone": "identifier",
+        "p_lab_tpm": 0.984,
+        "p_lab_group": 0.669,
+        "groups": 13,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 0.6,
+          "google": 3.7,
+          "openai": 1.5,
+          "other": 361.6
+        },
+        "probs": {
+          "anthropic": 0.002,
+          "google": 0.01,
+          "openai": 0.004,
+          "other": 0.984
+        }
+      },
+      {
+        "token": "csv",
+        "zone": "identifier",
+        "p_lab_tpm": 0.923,
+        "p_lab_group": 0.478,
+        "groups": 12,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 22.6,
+          "google": 5.3,
+          "openai": 7.8,
+          "other": 430.9
+        },
+        "probs": {
+          "anthropic": 0.048,
+          "google": 0.011,
+          "openai": 0.017,
+          "other": 0.923
+        }
+      },
+      {
+        "token": "é",
+        "zone": "comment",
+        "p_lab_tpm": 0.961,
+        "p_lab_group": 0.923,
+        "groups": 24,
+        "repos": 9,
+        "tpm": {
+          "anthropic": 1.5,
+          "google": 0.4,
+          "openai": 0.5,
+          "other": 59.0
+        },
+        "probs": {
+          "anthropic": 0.024,
+          "google": 0.007,
+          "openai": 0.008,
+          "other": 0.961
+        }
+      },
+      {
+        "token": "img",
+        "zone": "identifier",
+        "p_lab_tpm": 0.912,
+        "p_lab_group": 0.452,
+        "groups": 27,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 45.9,
+          "google": 14.7,
+          "openai": 9.3,
+          "other": 721.1
+        },
+        "probs": {
+          "anthropic": 0.058,
+          "google": 0.019,
+          "openai": 0.012,
+          "other": 0.912
+        }
+      },
+      {
+        "token": " et",
+        "zone": "comment",
+        "p_lab_tpm": 0.978,
+        "p_lab_group": 0.939,
+        "groups": 23,
+        "repos": 9,
+        "tpm": {
+          "anthropic": 0.3,
+          "google": 0.4,
+          "openai": 0.5,
+          "other": 52.8
+        },
+        "probs": {
+          "anthropic": 0.006,
+          "google": 0.008,
+          "openai": 0.009,
+          "other": 0.978
+        }
+      },
+      {
+        "token": " à",
+        "zone": "comment",
+        "p_lab_tpm": 0.984,
+        "p_lab_group": 0.951,
+        "groups": 25,
+        "repos": 8,
+        "tpm": {
+          "anthropic": 0.1,
+          "google": 0.4,
+          "openai": 0.5,
+          "other": 61.1
+        },
+        "probs": {
+          "anthropic": 0.002,
+          "google": 0.007,
+          "openai": 0.008,
+          "other": 0.984
+        }
+      },
+      {
+        "token": " de",
+        "zone": "string",
+        "p_lab_tpm": 0.924,
+        "p_lab_group": 0.736,
+        "groups": 36,
+        "repos": 8,
+        "tpm": {
+          "anthropic": 3.8,
+          "google": 2.8,
+          "openai": 1.5,
+          "other": 98.8
+        },
+        "probs": {
+          "anthropic": 0.035,
+          "google": 0.027,
+          "openai": 0.014,
+          "other": 0.924
+        }
+      },
+      {
+        "token": " {\n",
+        "zone": "comment",
+        "p_lab_tpm": 0.697,
+        "p_lab_group": 0.572,
+        "groups": 28,
+        "repos": 14,
+        "tpm": {
+          "anthropic": 9.4,
+          "google": 2.0,
+          "openai": 46.1,
+          "other": 132.4
+        },
+        "probs": {
+          "anthropic": 0.049,
+          "google": 0.011,
+          "openai": 0.243,
+          "other": 0.697
+        }
+      },
+      {
+        "token": "center",
+        "zone": "identifier",
+        "p_lab_tpm": 0.626,
+        "p_lab_group": 0.577,
+        "groups": 70,
+        "repos": 12,
+        "tpm": {
+          "anthropic": 40.3,
+          "google": 83.4,
+          "openai": 20.6,
+          "other": 241.5
+        },
+        "probs": {
+          "anthropic": 0.105,
+          "google": 0.216,
+          "openai": 0.053,
+          "other": 0.626
+        }
+      },
+      {
+        "token": ".html",
+        "zone": "comment",
+        "p_lab_tpm": 0.84,
+        "p_lab_group": 0.747,
+        "groups": 17,
+        "repos": 14,
+        "tpm": {
+          "anthropic": 2.6,
+          "google": 0.8,
+          "openai": 5.9,
+          "other": 48.7
+        },
+        "probs": {
+          "anthropic": 0.045,
+          "google": 0.014,
+          "openai": 0.101,
+          "other": 0.84
+        }
+      },
+      {
+        "token": "avec",
+        "zone": "identifier",
+        "p_lab_tpm": 0.998,
+        "p_lab_group": 0.922,
+        "groups": 15,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 0.1,
+          "google": 0.4,
+          "openai": 0.5,
+          "other": 546.2
+        },
+        "probs": {
+          "anthropic": 0.0,
+          "google": 0.001,
+          "openai": 0.001,
+          "other": 0.998
+        }
+      },
+      {
+        "token": " une",
+        "zone": "comment",
+        "p_lab_tpm": 0.977,
+        "p_lab_group": 0.94,
+        "groups": 20,
+        "repos": 9,
+        "tpm": {
+          "anthropic": 0.1,
+          "google": 0.4,
+          "openai": 0.5,
+          "other": 43.2
+        },
+        "probs": {
+          "anthropic": 0.002,
+          "google": 0.009,
+          "openai": 0.011,
+          "other": 0.977
+        }
+      },
+      {
+        "token": "blue",
+        "zone": "identifier",
+        "p_lab_tpm": 0.882,
+        "p_lab_group": 0.754,
+        "groups": 29,
+        "repos": 10,
+        "tpm": {
+          "anthropic": 2.4,
+          "google": 2.8,
+          "openai": 3.4,
+          "other": 64.5
+        },
+        "probs": {
+          "anthropic": 0.033,
+          "google": 0.039,
+          "openai": 0.047,
+          "other": 0.882
+        }
+      },
+      {
+        "token": "-lang",
+        "zone": "comment",
+        "p_lab_tpm": 0.96,
+        "p_lab_group": 0.857,
+        "groups": 12,
+        "repos": 11,
+        "tpm": {
+          "anthropic": 0.2,
+          "google": 0.4,
+          "openai": 1.0,
+          "other": 37.7
+        },
+        "probs": {
+          "anthropic": 0.005,
+          "google": 0.01,
+          "openai": 0.025,
+          "other": 0.96
+        }
+      }
+    ]
+  },
+  "text": {
+    "anthropic": [
+      {
+        "token": " \"",
+        "zone": "text",
+        "p_lab_tpm": 0.72,
+        "p_lab_group": 0.576,
+        "groups": 4263,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 3319.0,
+          "google": 723.1,
+          "openai": 567.7
+        },
+        "probs": {
+          "anthropic": 0.72,
+          "google": 0.157,
+          "openai": 0.123
+        }
+      },
+      {
+        "token": " nothing",
+        "zone": "text",
+        "p_lab_tpm": 0.871,
+        "p_lab_group": 0.697,
+        "groups": 2471,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 655.4,
+          "google": 53.9,
+          "openai": 43.4
+        },
+        "probs": {
+          "anthropic": 0.871,
+          "google": 0.072,
+          "openai": 0.058
+        }
+      },
+      {
+        "token": "\".",
+        "zone": "text",
+        "p_lab_tpm": 0.939,
+        "p_lab_group": 0.853,
+        "groups": 1396,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 284.3,
+          "google": 11.3,
+          "openai": 7.1
+        },
+        "probs": {
+          "anthropic": 0.939,
+          "google": 0.037,
+          "openai": 0.023
+        }
+      },
+      {
+        "token": " It",
+        "zone": "text",
+        "p_lab_tpm": 0.733,
+        "p_lab_group": 0.603,
+        "groups": 2965,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 1057.5,
+          "google": 61.9,
+          "openai": 324.2
+        },
+        "probs": {
+          "anthropic": 0.733,
+          "google": 0.043,
+          "openai": 0.225
+        }
+      },
+      {
+        "token": " about",
+        "zone": "text",
+        "p_lab_tpm": 0.807,
+        "p_lab_group": 0.593,
+        "groups": 1785,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 656.5,
+          "google": 59.1,
+          "openai": 98.0
+        },
+        "probs": {
+          "anthropic": 0.807,
+          "google": 0.073,
+          "openai": 0.12
+        }
+      },
+      {
+        "token": " says",
+        "zone": "text",
+        "p_lab_tpm": 0.785,
+        "p_lab_group": 0.665,
+        "groups": 1662,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 423.9,
+          "google": 31.5,
+          "openai": 84.5
+        },
+        "probs": {
+          "anthropic": 0.785,
+          "google": 0.058,
+          "openai": 0.157
+        }
+      },
+      {
+        "token": "the",
+        "zone": "text",
+        "p_lab_tpm": 0.741,
+        "p_lab_group": 0.584,
+        "groups": 2873,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 675.7,
+          "google": 121.8,
+          "openai": 114.5
+        },
+        "probs": {
+          "anthropic": 0.741,
+          "google": 0.134,
+          "openai": 0.126
+        }
+      },
+      {
+        "token": " shows",
+        "zone": "text",
+        "p_lab_tpm": 0.747,
+        "p_lab_group": 0.566,
+        "groups": 2135,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 585.2,
+          "google": 73.8,
+          "openai": 124.6
+        },
+        "probs": {
+          "anthropic": 0.747,
+          "google": 0.094,
+          "openai": 0.159
+        }
+      },
+      {
+        "token": "\",",
+        "zone": "text",
+        "p_lab_tpm": 0.793,
+        "p_lab_group": 0.679,
+        "groups": 1658,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 448.9,
+          "google": 86.4,
+          "openai": 31.0
+        },
+        "probs": {
+          "anthropic": 0.793,
+          "google": 0.153,
+          "openai": 0.055
+        }
+      },
+      {
+        "token": ";\n",
+        "zone": "text",
+        "p_lab_tpm": 0.842,
+        "p_lab_group": 0.786,
+        "groups": 958,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 327.6,
+          "google": 11.7,
+          "openai": 49.8
+        },
+        "probs": {
+          "anthropic": 0.842,
+          "google": 0.03,
+          "openai": 0.128
+        }
+      },
+      {
+        "token": " gets",
+        "zone": "text",
+        "p_lab_tpm": 0.782,
+        "p_lab_group": 0.611,
+        "groups": 1550,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 306.3,
+          "google": 37.1,
+          "openai": 48.5
+        },
+        "probs": {
+          "anthropic": 0.782,
+          "google": 0.095,
+          "openai": 0.124
+        }
+      },
+      {
+        "token": "\".\n",
+        "zone": "text",
+        "p_lab_tpm": 0.943,
+        "p_lab_group": 0.832,
+        "groups": 676,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 120.9,
+          "google": 5.6,
+          "openai": 1.7
+        },
+        "probs": {
+          "anthropic": 0.943,
+          "google": 0.044,
+          "openai": 0.013
+        }
+      },
+      {
+        "token": " That",
+        "zone": "text",
+        "p_lab_tpm": 0.702,
+        "p_lab_group": 0.564,
+        "groups": 2091,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 475.2,
+          "google": 48.4,
+          "openai": 153.2
+        },
+        "probs": {
+          "anthropic": 0.702,
+          "google": 0.072,
+          "openai": 0.226
+        }
+      },
+      {
+        "token": " goes",
+        "zone": "text",
+        "p_lab_tpm": 0.846,
+        "p_lab_group": 0.684,
+        "groups": 1187,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 229.9,
+          "google": 27.8,
+          "openai": 14.1
+        },
+        "probs": {
+          "anthropic": 0.846,
+          "google": 0.102,
+          "openai": 0.052
+        }
+      },
+      {
+        "token": " …",
+        "zone": "text",
+        "p_lab_tpm": 0.845,
+        "p_lab_group": 0.767,
+        "groups": 953,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 182.9,
+          "google": 18.5,
+          "openai": 15.2
+        },
+        "probs": {
+          "anthropic": 0.845,
+          "google": 0.085,
+          "openai": 0.07
+        }
+      },
+      {
+        "token": " holds",
+        "zone": "text",
+        "p_lab_tpm": 0.762,
+        "p_lab_group": 0.608,
+        "groups": 1386,
+        "repos": 7,
+        "tpm": {
+          "anthropic": 278.3,
+          "google": 51.7,
+          "openai": 35.0
+        },
+        "probs": {
+          "anthropic": 0.762,
+          "google": 0.142,
+          "openai": 0.096
+        }
+      },
+      {
+        "token": " refused",
+        "zone": "text",
+        "p_lab_tpm": 0.793,
+        "p_lab_group": 0.615,
+        "groups": 1103,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 313.8,
+          "google": 38.7,
+          "openai": 43.1
+        },
+        "probs": {
+          "anthropic": 0.793,
+          "google": 0.098,
+          "openai": 0.109
+        }
+      },
+      {
+        "token": "…",
+        "zone": "text",
+        "p_lab_tpm": 0.774,
+        "p_lab_group": 0.671,
+        "groups": 1098,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 285.6,
+          "google": 47.3,
+          "openai": 36.0
+        },
+        "probs": {
+          "anthropic": 0.774,
+          "google": 0.128,
+          "openai": 0.098
+        }
+      },
+      {
+        "token": " Nothing",
+        "zone": "text",
+        "p_lab_tpm": 0.868,
+        "p_lab_group": 0.744,
+        "groups": 903,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 144.4,
+          "google": 9.6,
+          "openai": 12.5
+        },
+        "probs": {
+          "anthropic": 0.868,
+          "google": 0.057,
+          "openai": 0.075
+        }
+      },
+      {
+        "token": " So",
+        "zone": "text",
+        "p_lab_tpm": 0.93,
+        "p_lab_group": 0.798,
+        "groups": 940,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 150.2,
+          "google": 8.9,
+          "openai": 2.4
+        },
+        "probs": {
+          "anthropic": 0.93,
+          "google": 0.055,
+          "openai": 0.015
+        }
+      },
+      {
+        "token": " (\"",
+        "zone": "text",
+        "p_lab_tpm": 0.795,
+        "p_lab_group": 0.631,
+        "groups": 1329,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 241.9,
+          "google": 57.3,
+          "openai": 5.1
+        },
+        "probs": {
+          "anthropic": 0.795,
+          "google": 0.188,
+          "openai": 0.017
+        }
+      },
+      {
+        "token": " exactly",
+        "zone": "text",
+        "p_lab_tpm": 0.745,
+        "p_lab_group": 0.703,
+        "groups": 1311,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 235.5,
+          "google": 9.3,
+          "openai": 71.4
+        },
+        "probs": {
+          "anthropic": 0.745,
+          "google": 0.03,
+          "openai": 0.226
+        }
+      },
+      {
+        "token": " id",
+        "zone": "text",
+        "p_lab_tpm": 0.781,
+        "p_lab_group": 0.642,
+        "groups": 1292,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 366.8,
+          "google": 31.3,
+          "openai": 71.4
+        },
+        "probs": {
+          "anthropic": 0.781,
+          "google": 0.067,
+          "openai": 0.152
+        }
+      },
+      {
+        "token": " carries",
+        "zone": "text",
+        "p_lab_tpm": 0.787,
+        "p_lab_group": 0.628,
+        "groups": 1238,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 214.8,
+          "google": 22.8,
+          "openai": 35.4
+        },
+        "probs": {
+          "anthropic": 0.787,
+          "google": 0.084,
+          "openai": 0.13
+        }
+      },
+      {
+        "token": " way",
+        "zone": "text",
+        "p_lab_tpm": 0.761,
+        "p_lab_group": 0.594,
+        "groups": 1254,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 213.6,
+          "google": 37.6,
+          "openai": 29.6
+        },
+        "probs": {
+          "anthropic": 0.761,
+          "google": 0.134,
+          "openai": 0.106
+        }
+      },
+      {
+        "token": " none",
+        "zone": "text",
+        "p_lab_tpm": 0.753,
+        "p_lab_group": 0.602,
+        "groups": 1189,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 212.6,
+          "google": 31.1,
+          "openai": 38.7
+        },
+        "probs": {
+          "anthropic": 0.753,
+          "google": 0.11,
+          "openai": 0.137
+        }
+      },
+      {
+        "token": "Not",
+        "zone": "text",
+        "p_lab_tpm": 0.805,
+        "p_lab_group": 0.624,
+        "groups": 888,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 136.6,
+          "google": 23.2,
+          "openai": 9.8
+        },
+        "probs": {
+          "anthropic": 0.805,
+          "google": 0.137,
+          "openai": 0.058
+        }
+      },
+      {
+        "token": " say",
+        "zone": "text",
+        "p_lab_tpm": 0.753,
+        "p_lab_group": 0.563,
+        "groups": 926,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 205.1,
+          "google": 33.7,
+          "openai": 33.7
+        },
+        "probs": {
+          "anthropic": 0.753,
+          "google": 0.124,
+          "openai": 0.124
+        }
+      },
+      {
+        "token": " behaviour",
+        "zone": "text",
+        "p_lab_tpm": 0.815,
+        "p_lab_group": 0.863,
+        "groups": 665,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 106.9,
+          "google": 3.5,
+          "openai": 20.9
+        },
+        "probs": {
+          "anthropic": 0.815,
+          "google": 0.026,
+          "openai": 0.159
+        }
+      },
+      {
+        "token": " else",
+        "zone": "text",
+        "p_lab_tpm": 0.786,
+        "p_lab_group": 0.621,
+        "groups": 919,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 146.4,
+          "google": 30.8,
+          "openai": 9.1
+        },
+        "probs": {
+          "anthropic": 0.786,
+          "google": 0.165,
+          "openai": 0.049
+        }
+      },
+      {
+        "token": "\".\n\n",
+        "zone": "text",
+        "p_lab_tpm": 0.96,
+        "p_lab_group": 0.896,
+        "groups": 470,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 60.3,
+          "google": 2.2,
+          "openai": 0.3
+        },
+        "probs": {
+          "anthropic": 0.96,
+          "google": 0.035,
+          "openai": 0.005
+        }
+      },
+      {
+        "token": " comes",
+        "zone": "text",
+        "p_lab_tpm": 0.776,
+        "p_lab_group": 0.621,
+        "groups": 828,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 131.9,
+          "google": 14.1,
+          "openai": 23.9
+        },
+        "probs": {
+          "anthropic": 0.776,
+          "google": 0.083,
+          "openai": 0.141
+        }
+      },
+      {
+        "token": " gone",
+        "zone": "text",
+        "p_lab_tpm": 0.797,
+        "p_lab_group": 0.678,
+        "groups": 869,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 146.8,
+          "google": 17.2,
+          "openai": 20.2
+        },
+        "probs": {
+          "anthropic": 0.797,
+          "google": 0.093,
+          "openai": 0.11
+        }
+      },
+      {
+        "token": " takes",
+        "zone": "text",
+        "p_lab_tpm": 0.742,
+        "p_lab_group": 0.631,
+        "groups": 1146,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 210.4,
+          "google": 24.3,
+          "openai": 48.8
+        },
+        "probs": {
+          "anthropic": 0.742,
+          "google": 0.086,
+          "openai": 0.172
+        }
+      },
+      {
+        "token": " Each",
+        "zone": "text",
+        "p_lab_tpm": 0.683,
+        "p_lab_group": 0.612,
+        "groups": 1077,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 185.6,
+          "google": 23.0,
+          "openai": 63.0
+        },
+        "probs": {
+          "anthropic": 0.683,
+          "google": 0.085,
+          "openai": 0.232
+        }
+      }
+    ],
+    "google": [
+      {
+        "token": " &",
+        "zone": "text",
+        "p_lab_tpm": 0.926,
+        "p_lab_group": 0.891,
+        "groups": 549,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 90.5,
+          "google": 1434.5,
+          "openai": 24.6
+        },
+        "probs": {
+          "anthropic": 0.058,
+          "google": 0.926,
+          "openai": 0.016
+        }
+      },
+      {
+        "token": ")**",
+        "zone": "text",
+        "p_lab_tpm": 0.923,
+        "p_lab_group": 0.899,
+        "groups": 453,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 46.6,
+          "google": 750.2,
+          "openai": 15.8
+        },
+        "probs": {
+          "anthropic": 0.057,
+          "google": 0.923,
+          "openai": 0.019
+        }
+      },
+      {
+        "token": " cleanly",
+        "zone": "text",
+        "p_lab_tpm": 0.903,
+        "p_lab_group": 0.89,
+        "groups": 525,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 42.1,
+          "google": 543.7,
+          "openai": 16.5
+        },
+        "probs": {
+          "anthropic": 0.07,
+          "google": 0.903,
+          "openai": 0.027
+        }
+      },
+      {
+        "token": "###",
+        "zone": "text",
+        "p_lab_tpm": 0.757,
+        "p_lab_group": 0.766,
+        "groups": 539,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 248.2,
+          "google": 1209.7,
+          "openai": 140.4
+        },
+        "probs": {
+          "anthropic": 0.155,
+          "google": 0.757,
+          "openai": 0.088
+        }
+      },
+      {
+        "token": " Waiting",
+        "zone": "text",
+        "p_lab_tpm": 0.96,
+        "p_lab_group": 0.95,
+        "groups": 268,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 8.8,
+          "google": 281.9,
+          "openai": 3.0
+        },
+        "probs": {
+          "anthropic": 0.03,
+          "google": 0.96,
+          "openai": 0.01
+        }
+      },
+      {
+        "token": "---\n\n",
+        "zone": "text",
+        "p_lab_tpm": 0.882,
+        "p_lab_group": 0.89,
+        "groups": 298,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 52.7,
+          "google": 436.9,
+          "openai": 5.7
+        },
+        "probs": {
+          "anthropic": 0.106,
+          "google": 0.882,
+          "openai": 0.012
+        }
+      },
+      {
+        "token": ")*",
+        "zone": "text",
+        "p_lab_tpm": 0.96,
+        "p_lab_group": 0.959,
+        "groups": 222,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 9.6,
+          "google": 262.5,
+          "openai": 1.3
+        },
+        "probs": {
+          "anthropic": 0.035,
+          "google": 0.96,
+          "openai": 0.005
+        }
+      },
+      {
+        "token": "(",
+        "zone": "text",
+        "p_lab_tpm": 0.817,
+        "p_lab_group": 0.748,
+        "groups": 473,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 224.2,
+          "google": 1173.7,
+          "openai": 39.4
+        },
+        "probs": {
+          "anthropic": 0.156,
+          "google": 0.817,
+          "openai": 0.027
+        }
+      },
+      {
+        "token": ")]",
+        "zone": "text",
+        "p_lab_tpm": 0.895,
+        "p_lab_group": 0.871,
+        "groups": 401,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 105.1,
+          "google": 1091.8,
+          "openai": 23.2
+        },
+        "probs": {
+          "anthropic": 0.086,
+          "google": 0.895,
+          "openai": 0.019
+        }
+      },
+      {
+        "token": " *(",
+        "zone": "text",
+        "p_lab_tpm": 0.954,
+        "p_lab_group": 0.956,
+        "groups": 162,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 8.6,
+          "google": 199.8,
+          "openai": 1.0
+        },
+        "probs": {
+          "anthropic": 0.041,
+          "google": 0.954,
+          "openai": 0.005
+        }
+      },
+      {
+        "token": "ull",
+        "zone": "text",
+        "p_lab_tpm": 0.698,
+        "p_lab_group": 0.704,
+        "groups": 710,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 588.9,
+          "google": 2485.0,
+          "openai": 484.5
+        },
+        "probs": {
+          "anthropic": 0.165,
+          "google": 0.698,
+          "openai": 0.136
+        }
+      },
+      {
+        "token": "/p",
+        "zone": "text",
+        "p_lab_tpm": 0.656,
+        "p_lab_group": 0.622,
+        "groups": 736,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 723.6,
+          "google": 2570.0,
+          "openai": 626.2
+        },
+        "probs": {
+          "anthropic": 0.185,
+          "google": 0.656,
+          "openai": 0.16
+        }
+      },
+      {
+        "token": " (~",
+        "zone": "text",
+        "p_lab_tpm": 0.884,
+        "p_lab_group": 0.884,
+        "groups": 234,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 31.6,
+          "google": 256.2,
+          "openai": 2.0
+        },
+        "probs": {
+          "anthropic": 0.109,
+          "google": 0.884,
+          "openai": 0.007
+        }
+      },
+      {
+        "token": " ~",
+        "zone": "text",
+        "p_lab_tpm": 0.762,
+        "p_lab_group": 0.758,
+        "groups": 349,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 182.5,
+          "google": 607.6,
+          "openai": 7.4
+        },
+        "probs": {
+          "anthropic": 0.229,
+          "google": 0.762,
+          "openai": 0.009
+        }
+      },
+      {
+        "token": " (**",
+        "zone": "text",
+        "p_lab_tpm": 0.952,
+        "p_lab_group": 0.958,
+        "groups": 175,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 5.2,
+          "google": 161.6,
+          "openai": 3.0
+        },
+        "probs": {
+          "anthropic": 0.031,
+          "google": 0.952,
+          "openai": 0.018
+        }
+      },
+      {
+        "token": "%",
+        "zone": "text",
+        "p_lab_tpm": 0.702,
+        "p_lab_group": 0.735,
+        "groups": 267,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 246.3,
+          "google": 821.5,
+          "openai": 102.4
+        },
+        "probs": {
+          "anthropic": 0.21,
+          "google": 0.702,
+          "openai": 0.087
+        }
+      },
+      {
+        "token": " vs",
+        "zone": "text",
+        "p_lab_tpm": 0.797,
+        "p_lab_group": 0.813,
+        "groups": 344,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 91.1,
+          "google": 384.6,
+          "openai": 6.7
+        },
+        "probs": {
+          "anthropic": 0.189,
+          "google": 0.797,
+          "openai": 0.014
+        }
+      },
+      {
+        "token": "`)",
+        "zone": "text",
+        "p_lab_tpm": 0.696,
+        "p_lab_group": 0.567,
+        "groups": 579,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 579.7,
+          "google": 1511.1,
+          "openai": 78.8
+        },
+        "probs": {
+          "anthropic": 0.267,
+          "google": 0.696,
+          "openai": 0.036
+        }
+      },
+      {
+        "token": "####",
+        "zone": "text",
+        "p_lab_tpm": 0.948,
+        "p_lab_group": 0.979,
+        "groups": 125,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 6.5,
+          "google": 124.6,
+          "openai": 0.3
+        },
+        "probs": {
+          "anthropic": 0.05,
+          "google": 0.948,
+          "openai": 0.003
+        }
+      },
+      {
+        "token": " Dec",
+        "zone": "text",
+        "p_lab_tpm": 0.817,
+        "p_lab_group": 0.748,
+        "groups": 187,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 63.4,
+          "google": 354.6,
+          "openai": 15.8
+        },
+        "probs": {
+          "anthropic": 0.146,
+          "google": 0.817,
+          "openai": 0.036
+        }
+      },
+      {
+        "token": "including",
+        "zone": "text",
+        "p_lab_tpm": 0.846,
+        "p_lab_group": 0.891,
+        "groups": 341,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 17.4,
+          "google": 206.1,
+          "openai": 20.2
+        },
+        "probs": {
+          "anthropic": 0.071,
+          "google": 0.846,
+          "openai": 0.083
+        }
+      },
+      {
+        "token": "Phase",
+        "zone": "text",
+        "p_lab_tpm": 0.903,
+        "p_lab_group": 0.886,
+        "groups": 171,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 22.6,
+          "google": 257.1,
+          "openai": 5.1
+        },
+        "probs": {
+          "anthropic": 0.079,
+          "google": 0.903,
+          "openai": 0.018
+        }
+      },
+      {
+        "token": "×",
+        "zone": "text",
+        "p_lab_tpm": 0.801,
+        "p_lab_group": 0.794,
+        "groups": 162,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 65.5,
+          "google": 303.6,
+          "openai": 10.1
+        },
+        "probs": {
+          "anthropic": 0.173,
+          "google": 0.801,
+          "openai": 0.027
+        }
+      },
+      {
+        "token": " Nov",
+        "zone": "text",
+        "p_lab_tpm": 0.807,
+        "p_lab_group": 0.795,
+        "groups": 111,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 58.6,
+          "google": 281.0,
+          "openai": 8.8
+        },
+        "probs": {
+          "anthropic": 0.168,
+          "google": 0.807,
+          "openai": 0.025
+        }
+      },
+      {
+        "token": " Phase",
+        "zone": "text",
+        "p_lab_tpm": 0.787,
+        "p_lab_group": 0.804,
+        "groups": 143,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 56.3,
+          "google": 273.4,
+          "openai": 17.5
+        },
+        "probs": {
+          "anthropic": 0.162,
+          "google": 0.787,
+          "openai": 0.05
+        }
+      },
+      {
+        "token": " me",
+        "zone": "text",
+        "p_lab_tpm": 0.734,
+        "p_lab_group": 0.818,
+        "groups": 325,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 105.2,
+          "google": 318.1,
+          "openai": 10.1
+        },
+        "probs": {
+          "anthropic": 0.243,
+          "google": 0.734,
+          "openai": 0.023
+        }
+      },
+      {
+        "token": " Code",
+        "zone": "text",
+        "p_lab_tpm": 0.795,
+        "p_lab_group": 0.807,
+        "groups": 185,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 35.8,
+          "google": 241.3,
+          "openai": 26.3
+        },
+        "probs": {
+          "anthropic": 0.118,
+          "google": 0.795,
+          "openai": 0.087
+        }
+      },
+      {
+        "token": " Turn",
+        "zone": "text",
+        "p_lab_tpm": 0.854,
+        "p_lab_group": 0.822,
+        "groups": 125,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 20.2,
+          "google": 183.1,
+          "openai": 11.1
+        },
+        "probs": {
+          "anthropic": 0.094,
+          "google": 0.854,
+          "openai": 0.052
+        }
+      },
+      {
+        "token": "**:",
+        "zone": "text",
+        "p_lab_tpm": 0.717,
+        "p_lab_group": 0.654,
+        "groups": 217,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 195.1,
+          "google": 518.6,
+          "openai": 9.4
+        },
+        "probs": {
+          "anthropic": 0.27,
+          "google": 0.717,
+          "openai": 0.013
+        }
+      },
+      {
+        "token": "cr",
+        "zone": "text",
+        "p_lab_tpm": 0.81,
+        "p_lab_group": 0.801,
+        "groups": 128,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 31.7,
+          "google": 204.1,
+          "openai": 16.2
+        },
+        "probs": {
+          "anthropic": 0.126,
+          "google": 0.81,
+          "openai": 0.064
+        }
+      },
+      {
+        "token": " am",
+        "zone": "text",
+        "p_lab_tpm": 0.837,
+        "p_lab_group": 0.905,
+        "groups": 210,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 13.2,
+          "google": 131.8,
+          "openai": 12.5
+        },
+        "probs": {
+          "anthropic": 0.084,
+          "google": 0.837,
+          "openai": 0.079
+        }
+      },
+      {
+        "token": " `\"",
+        "zone": "text",
+        "p_lab_tpm": 0.781,
+        "p_lab_group": 0.756,
+        "groups": 234,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 78.4,
+          "google": 367.2,
+          "openai": 24.6
+        },
+        "probs": {
+          "anthropic": 0.167,
+          "google": 0.781,
+          "openai": 0.052
+        }
+      },
+      {
+        "token": "\\$",
+        "zone": "text",
+        "p_lab_tpm": 0.989,
+        "p_lab_group": 0.982,
+        "groups": 49,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 1.6,
+          "google": 170.0,
+          "openai": 0.3
+        },
+        "probs": {
+          "anthropic": 0.009,
+          "google": 0.989,
+          "openai": 0.002
+        }
+      },
+      {
+        "token": "~",
+        "zone": "text",
+        "p_lab_tpm": 0.869,
+        "p_lab_group": 0.858,
+        "groups": 155,
+        "repos": 5,
+        "tpm": {
+          "anthropic": 24.6,
+          "google": 191.3,
+          "openai": 4.4
+        },
+        "probs": {
+          "anthropic": 0.112,
+          "google": 0.869,
+          "openai": 0.02
+        }
+      },
+      {
+        "token": " onto",
+        "zone": "text",
+        "p_lab_tpm": 0.708,
+        "p_lab_group": 0.757,
+        "groups": 321,
+        "repos": 6,
+        "tpm": {
+          "anthropic": 87.0,
+          "google": 288.2,
+          "openai": 31.6
+        },
+        "probs": {
+          "anthropic": 0.214,
+          "google": 0.708,
+          "openai": 0.078
+        }
+      }
+    ],
+    "openai": [
+      {
+        "token": "’ll",
+        "zone": "text",
+        "p_lab_tpm": 0.975,
+        "p_lab_group": 0.919,
+        "groups": 546,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 1.0,
+          "google": 18.0,
+          "openai": 728.9
+        },
+        "probs": {
+          "anthropic": 0.001,
+          "google": 0.024,
+          "openai": 0.975
+        }
+      },
+      {
+        "token": "ENTS",
+        "zone": "text",
+        "p_lab_tpm": 0.926,
+        "p_lab_group": 0.726,
+        "groups": 762,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 42.3,
+          "google": 69.9,
+          "openai": 1396.6
+        },
+        "probs": {
+          "anthropic": 0.028,
+          "google": 0.046,
+          "openai": 0.926
+        }
+      },
+      {
+        "token": "AG",
+        "zone": "text",
+        "p_lab_tpm": 0.931,
+        "p_lab_group": 0.719,
+        "groups": 759,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 31.3,
+          "google": 72.3,
+          "openai": 1391.2
+        },
+        "probs": {
+          "anthropic": 0.021,
+          "google": 0.048,
+          "openai": 0.931
+        }
+      },
+      {
+        "token": "’s",
+        "zone": "text",
+        "p_lab_tpm": 0.862,
+        "p_lab_group": 0.775,
+        "groups": 645,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 17.7,
+          "google": 129.2,
+          "openai": 920.2
+        },
+        "probs": {
+          "anthropic": 0.017,
+          "google": 0.121,
+          "openai": 0.862
+        }
+      },
+      {
+        "token": "-L",
+        "zone": "text",
+        "p_lab_tpm": 0.971,
+        "p_lab_group": 0.866,
+        "groups": 755,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 7.7,
+          "google": 22.6,
+          "openai": 1012.1
+        },
+        "probs": {
+          "anthropic": 0.007,
+          "google": 0.022,
+          "openai": 0.971
+        }
+      },
+      {
+        "token": " “",
+        "zone": "text",
+        "p_lab_tpm": 0.944,
+        "p_lab_group": 0.874,
+        "groups": 506,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 12.6,
+          "google": 9.8,
+          "openai": 378.4
+        },
+        "probs": {
+          "anthropic": 0.031,
+          "google": 0.024,
+          "openai": 0.944
+        }
+      },
+      {
+        "token": "’m",
+        "zone": "text",
+        "p_lab_tpm": 0.969,
+        "p_lab_group": 0.892,
+        "groups": 311,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 0.2,
+          "google": 9.8,
+          "openai": 313.1
+        },
+        "probs": {
+          "anthropic": 0.001,
+          "google": 0.03,
+          "openai": 0.969
+        }
+      },
+      {
+        "token": "”",
+        "zone": "text",
+        "p_lab_tpm": 0.935,
+        "p_lab_group": 0.855,
+        "groups": 370,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 8.0,
+          "google": 9.1,
+          "openai": 246.1
+        },
+        "probs": {
+          "anthropic": 0.03,
+          "google": 0.035,
+          "openai": 0.935
+        }
+      },
+      {
+        "token": "/blob",
+        "zone": "text",
+        "p_lab_tpm": 0.918,
+        "p_lab_group": 0.833,
+        "groups": 816,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 31.1,
+          "google": 26.3,
+          "openai": 639.7
+        },
+        "probs": {
+          "anthropic": 0.045,
+          "google": 0.038,
+          "openai": 0.918
+        }
+      },
+      {
+        "token": "L",
+        "zone": "text",
+        "p_lab_tpm": 0.803,
+        "p_lab_group": 0.632,
+        "groups": 808,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 72.1,
+          "google": 91.0,
+          "openai": 663.9
+        },
+        "probs": {
+          "anthropic": 0.087,
+          "google": 0.11,
+          "openai": 0.803
+        }
+      },
+      {
+        "token": "When",
+        "zone": "text",
+        "p_lab_tpm": 0.867,
+        "p_lab_group": 0.71,
+        "groups": 1120,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 80.5,
+          "google": 30.4,
+          "openai": 720.5
+        },
+        "probs": {
+          "anthropic": 0.097,
+          "google": 0.037,
+          "openai": 0.867
+        }
+      },
+      {
+        "token": " retain",
+        "zone": "text",
+        "p_lab_tpm": 0.9,
+        "p_lab_group": 0.764,
+        "groups": 420,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 17.4,
+          "google": 6.5,
+          "openai": 214.1
+        },
+        "probs": {
+          "anthropic": 0.073,
+          "google": 0.027,
+          "openai": 0.9
+        }
+      },
+      {
+        "token": "’ve",
+        "zone": "text",
+        "p_lab_tpm": 0.931,
+        "p_lab_group": 0.739,
+        "groups": 123,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 0.3,
+          "google": 6.5,
+          "openai": 91.2
+        },
+        "probs": {
+          "anthropic": 0.003,
+          "google": 0.066,
+          "openai": 0.931
+        }
+      },
+      {
+        "token": "/actions",
+        "zone": "text",
+        "p_lab_tpm": 0.782,
+        "p_lab_group": 0.555,
+        "groups": 410,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 146.8,
+          "google": 27.4,
+          "openai": 623.2
+        },
+        "probs": {
+          "anthropic": 0.184,
+          "google": 0.034,
+          "openai": 0.782
+        }
+      },
+      {
+        "token": " Preserve",
+        "zone": "text",
+        "p_lab_tpm": 0.824,
+        "p_lab_group": 0.636,
+        "groups": 302,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 14.1,
+          "google": 19.8,
+          "openai": 158.2
+        },
+        "probs": {
+          "anthropic": 0.073,
+          "google": 0.103,
+          "openai": 0.824
+        }
+      },
+      {
+        "token": " therefore",
+        "zone": "text",
+        "p_lab_tpm": 0.834,
+        "p_lab_group": 0.67,
+        "groups": 604,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 55.3,
+          "google": 6.1,
+          "openai": 308.4
+        },
+        "probs": {
+          "anthropic": 0.149,
+          "google": 0.016,
+          "openai": 0.834
+        }
+      },
+      {
+        "token": " establish",
+        "zone": "text",
+        "p_lab_tpm": 0.862,
+        "p_lab_group": 0.717,
+        "groups": 198,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 9.8,
+          "google": 7.8,
+          "openai": 110.1
+        },
+        "probs": {
+          "anthropic": 0.077,
+          "google": 0.061,
+          "openai": 0.862
+        }
+      },
+      {
+        "token": "erve",
+        "zone": "text",
+        "p_lab_tpm": 0.908,
+        "p_lab_group": 0.756,
+        "groups": 400,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 6.6,
+          "google": 10.9,
+          "openai": 172.0
+        },
+        "probs": {
+          "anthropic": 0.035,
+          "google": 0.057,
+          "openai": 0.908
+        }
+      },
+      {
+        "token": ".”",
+        "zone": "text",
+        "p_lab_tpm": 0.951,
+        "p_lab_group": 0.903,
+        "groups": 113,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 2.1,
+          "google": 0.4,
+          "openai": 49.2
+        },
+        "probs": {
+          "anthropic": 0.04,
+          "google": 0.008,
+          "openai": 0.951
+        }
+      },
+      {
+        "token": "Pres",
+        "zone": "text",
+        "p_lab_tpm": 0.893,
+        "p_lab_group": 0.695,
+        "groups": 397,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 6.7,
+          "google": 13.7,
+          "openai": 170.7
+        },
+        "probs": {
+          "anthropic": 0.035,
+          "google": 0.072,
+          "openai": 0.893
+        }
+      },
+      {
+        "token": " successful",
+        "zone": "text",
+        "p_lab_tpm": 0.76,
+        "p_lab_group": 0.565,
+        "groups": 351,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 47.1,
+          "google": 12.4,
+          "openai": 188.9
+        },
+        "probs": {
+          "anthropic": 0.19,
+          "google": 0.05,
+          "openai": 0.76
+        }
+      },
+      {
+        "token": " supplies",
+        "zone": "text",
+        "p_lab_tpm": 0.866,
+        "p_lab_group": 0.75,
+        "groups": 181,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 9.6,
+          "google": 2.4,
+          "openai": 77.4
+        },
+        "probs": {
+          "anthropic": 0.108,
+          "google": 0.027,
+          "openai": 0.866
+        }
+      },
+      {
+        "token": " retaining",
+        "zone": "text",
+        "p_lab_tpm": 0.902,
+        "p_lab_group": 0.712,
+        "groups": 173,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 1.5,
+          "google": 6.1,
+          "openai": 69.7
+        },
+        "probs": {
+          "anthropic": 0.02,
+          "google": 0.079,
+          "openai": 0.902
+        }
+      },
+      {
+        "token": " publication",
+        "zone": "text",
+        "p_lab_tpm": 0.79,
+        "p_lab_group": 0.613,
+        "groups": 165,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 26.4,
+          "google": 6.9,
+          "openai": 125.6
+        },
+        "probs": {
+          "anthropic": 0.166,
+          "google": 0.044,
+          "openai": 0.79
+        }
+      },
+      {
+        "token": ",”",
+        "zone": "text",
+        "p_lab_tpm": 0.987,
+        "p_lab_group": 0.972,
+        "groups": 76,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 0.2,
+          "google": 0.2,
+          "openai": 32.0
+        },
+        "probs": {
+          "anthropic": 0.006,
+          "google": 0.007,
+          "openai": 0.987
+        }
+      },
+      {
+        "token": " retained",
+        "zone": "text",
+        "p_lab_tpm": 0.82,
+        "p_lab_group": 0.61,
+        "groups": 258,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 26.8,
+          "google": 10.2,
+          "openai": 168.7
+        },
+        "probs": {
+          "anthropic": 0.13,
+          "google": 0.05,
+          "openai": 0.82
+        }
+      },
+      {
+        "token": " identifies",
+        "zone": "text",
+        "p_lab_tpm": 0.883,
+        "p_lab_group": 0.739,
+        "groups": 106,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 5.4,
+          "google": 1.3,
+          "openai": 50.5
+        },
+        "probs": {
+          "anthropic": 0.094,
+          "google": 0.023,
+          "openai": 0.883
+        }
+      },
+      {
+        "token": " retains",
+        "zone": "text",
+        "p_lab_tpm": 0.876,
+        "p_lab_group": 0.719,
+        "groups": 243,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 9.1,
+          "google": 5.4,
+          "openai": 102.4
+        },
+        "probs": {
+          "anthropic": 0.078,
+          "google": 0.046,
+          "openai": 0.876
+        }
+      },
+      {
+        "token": " Consequently",
+        "zone": "text",
+        "p_lab_tpm": 0.995,
+        "p_lab_group": 0.983,
+        "groups": 298,
+        "repos": 2,
+        "tpm": {
+          "anthropic": 0.2,
+          "google": 0.4,
+          "openai": 119.5
+        },
+        "probs": {
+          "anthropic": 0.002,
+          "google": 0.004,
+          "openai": 0.995
+        }
+      },
+      {
+        "token": " incorrect",
+        "zone": "text",
+        "p_lab_tpm": 0.931,
+        "p_lab_group": 0.842,
+        "groups": 71,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 0.7,
+          "google": 1.5,
+          "openai": 29.6
+        },
+        "probs": {
+          "anthropic": 0.021,
+          "google": 0.048,
+          "openai": 0.931
+        }
+      },
+      {
+        "token": " distinguish",
+        "zone": "text",
+        "p_lab_tpm": 0.804,
+        "p_lab_group": 0.554,
+        "groups": 169,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 9.1,
+          "google": 8.3,
+          "openai": 71.0
+        },
+        "probs": {
+          "anthropic": 0.103,
+          "google": 0.093,
+          "openai": 0.804
+        }
+      },
+      {
+        "token": "’t",
+        "zone": "text",
+        "p_lab_tpm": 0.782,
+        "p_lab_group": 0.623,
+        "groups": 200,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 0.5,
+          "google": 33.2,
+          "openai": 120.5
+        },
+        "probs": {
+          "anthropic": 0.003,
+          "google": 0.215,
+          "openai": 0.782
+        }
+      },
+      {
+        "token": "Validation",
+        "zone": "text",
+        "p_lab_tpm": 0.847,
+        "p_lab_group": 0.749,
+        "groups": 197,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 10.1,
+          "google": 2.2,
+          "openai": 68.0
+        },
+        "probs": {
+          "anthropic": 0.126,
+          "google": 0.027,
+          "openai": 0.847
+        }
+      },
+      {
+        "token": " authorized",
+        "zone": "text",
+        "p_lab_tpm": 0.778,
+        "p_lab_group": 0.562,
+        "groups": 129,
+        "repos": 4,
+        "tpm": {
+          "anthropic": 10.7,
+          "google": 8.3,
+          "openai": 66.3
+        },
+        "probs": {
+          "anthropic": 0.125,
+          "google": 0.097,
+          "openai": 0.778
+        }
+      },
+      {
+        "token": " reproduced",
+        "zone": "text",
+        "p_lab_tpm": 0.83,
+        "p_lab_group": 0.61,
+        "groups": 156,
+        "repos": 3,
+        "tpm": {
+          "anthropic": 15.1,
+          "google": 2.8,
+          "openai": 87.9
+        },
+        "probs": {
+          "anthropic": 0.143,
+          "google": 0.027,
+          "openai": 0.83
+        }
+      }
+    ]
+  }
+}

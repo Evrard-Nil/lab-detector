@@ -1,0 +1,34 @@
+name: Update AI Labs Card
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ai-labs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Generate AI Labs SVG cards
+        run: |
+          uvx --from git+https://github.com/Evrard-Nil/lab-detector lab-detector . \
+            --svg .github/ai-labs.svg --theme dark
+          uvx --from git+https://github.com/Evrard-Nil/lab-detector lab-detector . \
+            --svg .github/ai-labs-light.svg --theme light
+
+      - name: Commit updated SVG cards if changed
+        run: |
+          if ! git diff --quiet -- .github/ai-labs*.svg; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add .github/ai-labs*.svg
+            git commit -m "chore: update AI Labs SVG card"
+            git push
+          fi
