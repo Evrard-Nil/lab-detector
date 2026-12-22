@@ -99,6 +99,12 @@ Then embed it in your `README.md` with automatic dark/light theme switching:
 </picture>
 ```
 
+## Train a 32M Causal Prefix Transformer (Colab)
+
+Want to train the next-generation neural model (**Ettin-Decoder-32M**, hierarchical per-model-family prototypes + causal per-token belief deltas, ~32 MB `int8` ONNX on CPU) on open matched-prompt benchmarks?
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Evrard-Nil/lab-detector/blob/main/notebooks/train_ettin_32m_colab.ipynb)
+
 ## License
 
 MIT
