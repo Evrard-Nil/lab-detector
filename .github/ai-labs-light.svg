@@ -9,10 +9,10 @@
   </style>
   <rect x="0.5" y="0.5" width="379" height="131" rx="10" ry="10" fill="#ffffff" stroke="#d0d7de" />
   <text x="20" y="34" font-size="16" font-weight="600" fill="#1f2328">AI Labs</text>
-  <text x="20" y="48" font-size="11.5" fill="#656d76">lab-detector · 9 files</text>
+  <text x="20" y="48" font-size="11.5" fill="#656d76">lab-detector · 11 files</text>
   <rect x="20" y="66" width="340" height="10" rx="5" ry="5" fill="#eaeef2" />
   <g clip-path="url(#bar-clip)">
-    <rect x="20.00" y="66" width="320.90" height="10" fill="#4285F4" /><rect x="342.40" y="66" width="17.60" height="10" fill="#8B949E" />
+    <rect x="20.00" y="66" width="328.68" height="10" fill="#4285F4" /><rect x="350.18" y="66" width="9.82" height="10" fill="#8B949E" />
   </g>
-  <circle cx="25.0" cy="90.0" r="4.5" fill="#4285F4" /><text x="36.0" y="94.0" font-size="13" font-weight="600" fill="#1f2328">Gemini<tspan dx="6" font-weight="400" fill="#656d76">94.8%</tspan></text><circle cx="195.0" cy="90.0" r="4.5" fill="#8B949E" /><text x="206.0" y="94.0" font-size="13" font-weight="600" fill="#1f2328">Other<tspan dx="6" font-weight="400" fill="#656d76">5.2%</tspan></text>
+  <circle cx="25.0" cy="90.0" r="4.5" fill="#4285F4" /><text x="36.0" y="94.0" font-size="13" font-weight="600" fill="#1f2328">Gemini<tspan dx="6" font-weight="400" fill="#656d76">97.1%</tspan></text><circle cx="195.0" cy="90.0" r="4.5" fill="#8B949E" /><text x="206.0" y="94.0" font-size="13" font-weight="600" fill="#1f2328">Other<tspan dx="6" font-weight="400" fill="#656d76">2.9%</tspan></text>
 </svg>
