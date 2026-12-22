@@ -10,6 +10,12 @@ dependencies = [
     "tiktoken>=0.8",
 ]
 
+[project.optional-dependencies]
+neural = [
+    "onnxruntime>=1.19",
+    "tokenizers>=0.19,<1.0",
+]
+
 [project.scripts]
 lab-detector = "lab_detector.cli:main"
 

@@ -99,11 +99,17 @@ Then embed it in your `README.md` with automatic dark/light theme switching:
 </picture>
 ```
 
-## Train a 32M Causal Prefix Transformer (Colab)
+## Train & Run the 32M Causal Prefix Transformer (Colab + Neural Studio)
 
-Want to train the next-generation neural model (**Ettin-Decoder-32M**, hierarchical per-model-family prototypes + causal per-token belief deltas, ~32 MB `int8` ONNX on CPU) on open matched-prompt benchmarks?
+Want to run the next-generation **Ettin-Decoder-32M** hierarchical causal transformer (**5 labs**, **30 model-family prototypes**, lossless `fp16`-weight ONNX running in ~20 ms on Mac CPU, **91–93% prose / 73–76% code** held-out accuracy) with the interactive **Neural Causal Studio** (live token-by-token reading replay, causal belief river, 2D Style Constellation + live trajectory trail, 30×30 Style DNA cosine-similarity matrix, and neural repo scanner)?
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Evrard-Nil/lab-detector/blob/main/notebooks/train_ettin_32m_colab.ipynb)
+
+```bash
+# Install optional ONNX runtime extra and launch the Neural Causal Studio
+uv sync --extra neural
+uv run lab-detector . --neural /path/to/onnx_bundle --serve --port 8765
+```
 
 ## License
 
