@@ -523,16 +523,17 @@ document.getElementById("scratch-run").onclick = async () => {
 // Distinctive tokens table
 let dtMod = "text", dtLab = "anthropic";
 function renderDistinctiveTable() {
+  const hasOther = Boolean(DISTINCTIVE[dtMod] && DISTINCTIVE[dtMod].other);
   const otherBtn = document.getElementById("dt-other-btn");
-  otherBtn.style.display = dtMod === "code" ? "" : "none";
+  otherBtn.style.display = hasOther ? "" : "none";
   document.getElementById("dt-tpm-head").textContent =
-    dtMod === "code" ? "TPM (Claude / Gemini / GPT / Other)" : "TPM (Claude / Gemini / GPT)";
-  if (dtMod === "text" && dtLab === "other") dtLab = "anthropic";
+    hasOther ? "TPM (Claude / Gemini / GPT / Other)" : "TPM (Claude / Gemini / GPT)";
+  if (!hasOther && dtLab === "other") dtLab = "anthropic";
   const items = (DISTINCTIVE[dtMod] && DISTINCTIVE[dtMod][dtLab]) || [];
   const tbody = document.getElementById("dt-tbody");
   tbody.innerHTML = items.map(it => {
     const tpm = it.tpm;
-    const tpmStr = dtMod === "code"
+    const tpmStr = hasOther
       ? `${tpm.anthropic} / ${tpm.google} / ${tpm.openai} / ${tpm.other}`
       : `${tpm.anthropic} / ${tpm.google} / ${tpm.openai}`;
     return `<tr>

@@ -1,6 +1,6 @@
 # lab-detector
 
-A lightweight (~1.4 MB, CPU-only) per-token AI model lab attribution tool that estimates which lab (**Claude**, **Gemini**, **GPT**, or **Other / Human**) wrote the files in any repository—rendered like GitHub's **Languages** bar.
+A lightweight (~3.0 MB, CPU-only) per-token AI model lab attribution tool that estimates which lab (**Claude**, **Gemini**, **GPT**, or **Other / Human**) wrote the files in any repository—rendered like GitHub's **Languages** bar.
 
 <p align="left">
   <picture>
@@ -39,29 +39,29 @@ Instead of scoring forced language syntax (like `use`, `const`, `pub`, `if`, bra
 - **In code files:** comments and docstrings, human-facing string literals (test names, error/log messages, UI copy), and free-choice identifier naming sub-words (split across camelCase/snake_case, excluding keywords, primitive types, and single-/multi-line import/use blocks).
 - **In docs / Markdown / prose:** all `cl100k_base` BPE unigrams and contextual bigrams.
 - **Cross-project vocabulary gating:** tokens only enter the model vocabulary if they appear across multiple independent projects (or are universal typography/comment markers), stripping project-specific domain nouns so the model transfers to unseen repositories.
-- **Compact & transparent:** ~1.4 MB `float16` sparse token weights (`numpy` + `tiktoken` only). Every token gets an inspectable 4-class probability `[P(Claude), P(Gemini), P(GPT), P(Other)]`.
+- **Compact & transparent:** ~3.0 MB `float16` sparse token weights (`numpy` + `tiktoken` only). Every token gets an inspectable 4-class probability `[P(Claude), P(Gemini), P(GPT), P(Other)]` across both code and prose/docs.
 
 ## Distinctive Cross-Repo Tokens
 
 | Lab | Code / Comment Tendencies | Prose / Docs Tendencies |
 |---|---|---|
-| **Claude** | Spaced em-dashes (` —`), JSDoc blocks (`/**`), Unicode arrows (` →`), conversational comment phrasing (`would`, `nothing`, `rather`, `every`) | Punctuation outside ASCII quotes (`".`, `",`), ellipses (` …`), checkmarks (` ✓`), conversational openers (`So`, `But`) |
-| **Gemini** | ASCII arrows (` ->`) in comments, naming choices (`idx`, `repo`, `dir`, `reset`, `compile`, `real`) | Ampersands (` &`) in headings/bullets, parenthetical bold/italic (`)**`, `)*`, ` *(`), H4 headings (`####`), `cleanly` |
-| **GPT** | Concise inline comments (rare JSDoc), formal test/message wording (`evidence`, `decision`, `original`, `retained`) | Typographic curly quotes & apostrophes (`’ll`, `’m`, `’s`, ` “`, `”`), formal connectives (`Consequently`, `nevertheless`, `retain`) |
-| **Other / Human** | Block comments (`/*`), `TODO` comments, classic naming (`builder`, `my`, `equals`, `bar`) & low-signal fallback | Low-confidence uncertainty shrinkage to `Other` |
+| **Claude** | Spaced em-dashes (` —`), JSDoc blocks (` *`, `/**`), backticks in comments (`` ` ``), conversational comment phrasing (`'s`, `so`, `would`, `nothing`, `every`) | Punctuation outside ASCII quotes (`".`), conversational phrasing (`nothing`, `own`, `says`, `shows`, `holds`) |
+| **Gemini** | Naming choices (`repo`, `idx`, `area`, `prep`, `reset`, `outputs`, `spy`, `ws`, `stub`) and ASCII arrows (` ->`) | Ampersands (` &`) in headings/bullets, parenthetical bold/code (`)**`, ` (`), `cleanly` |
+| **GPT** | Printf-style formatting (` %`, `=%`), formal test/message wording (`evidence`, `repair`, `fatal`, `maximum`, `requires`, `directory`) | Typographic curly quotes & apostrophes (`’s`, `’ll`, ` “`), GitHub line-range links (`/blob`, `-L`), formal connectives (`retain`, `reference`) |
+| **Other / Human** | Classic OSS comment/naming patterns (`TODO`, `foo`, `ast`, `expr`, `https://`, `/issues` links) & low-signal fallback | Pre-LLM OSS docs patterns (`http`, `/master` links, `.org`, `API`, raw HTML tags) |
 
 ## Benchmarks (Strict Zero-Shot Unseen Repos)
 
-Trained on ~82,000 deduplicated single-lab code and prose samples across 52 repositories (including pre-2023 human-written commits for `Other`), evaluated strictly zero-shot on completely held-out repositories:
+Trained on ~121,000 deduplicated single-lab code and prose samples across 75+ repositories (including 8 pre-2022 open-source repositories for human-written `Other` code and docs), evaluated strictly zero-shot on 12 completely held-out repositories:
 
-- **Text / Docs / Prose:** **93.8% accuracy** (`0.928` macro F1; in-repo held-out **95.8%**)
-- **Code (4-class, free-choice tokens only):** **59.0% accuracy** (`0.539` macro F1 vs. 25% random; in-repo held-out **72.7%**)
+- **Text / Docs / Prose (4-class):** **87.9% accuracy** (`0.863` macro F1; in-repo held-out **94.5%**; unseen `Other` human docs F1 **0.812**)
+- **Code (4-class, free-choice tokens only):** **66.6% accuracy** (`0.560` macro F1 vs. 25% random; in-repo held-out **74.8%**)
 
 > **Caveat:** Stylometric attribution is a probabilistic indicator—strong on docs, comments, and multi-file repositories, and intentionally conservative on short or boilerplate files (which roll into `Other`). Treat it like GitHub's Languages bar, not forensic proof or a blocking CI gate.
 
 ## Auto-Updating GitHub Action Badge
 
-Because the model is ~1.4 MB and scans a typical repo in a couple of seconds on CPU, you can keep a live **AI Labs** card in your README using `.github/workflows/ai-labs.yml` (runs on push to `main`, never blocks PRs):
+Because the model is ~3.0 MB and scans a typical repo in a couple of seconds on CPU, you can keep a live **AI Labs** card in your README using `.github/workflows/ai-labs.yml` (runs on push to `main`, never blocks PRs):
 
 ```yaml
 name: Update AI Labs Card

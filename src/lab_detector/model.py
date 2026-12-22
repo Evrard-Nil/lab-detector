@@ -305,7 +305,7 @@ class LabTokenModel:
                         vec += 0.35 * w_b
                         has_w = True
                     if wt_u is not None:
-                        wt4 = np.array([wt_u[0], wt_u[1], wt_u[2], 0.0]) * 0.65
+                        wt4 = (wt_u if self.text_head.labs == LABS else np.array([wt_u[0], wt_u[1], wt_u[2], 0.0])) * 0.65
                         vec += wt4
                         vec_u += wt4
                         has_w = True
@@ -389,11 +389,13 @@ class LabTokenModel:
                         0.35 * w_b if w_b is not None else 0.0
                     )
                     p_sub = _softmax(v / self.text_head.token_temp)
-                    p4 = np.array([p_sub[0] * 0.85, p_sub[1] * 0.85, p_sub[2] * 0.85, 0.15])
+                    p4 = p_sub if self.text_head.labs == LABS else np.array([p_sub[0] * 0.85, p_sub[1] * 0.85, p_sub[2] * 0.85, 0.15])
                     per_tok_probs.append(p4)
                     if w_u is not None:
                         pu_sub = _softmax(w_u / self.text_head.token_temp)
-                        per_tok_uni_probs.append(np.array([pu_sub[0] * 0.85, pu_sub[1] * 0.85, pu_sub[2] * 0.85, 0.15]))
+                        per_tok_uni_probs.append(
+                            pu_sub if self.text_head.labs == LABS else np.array([pu_sub[0] * 0.85, pu_sub[1] * 0.85, pu_sub[2] * 0.85, 0.15])
+                        )
                     else:
                         per_tok_uni_probs.append(np.full(4, 0.25))
 
